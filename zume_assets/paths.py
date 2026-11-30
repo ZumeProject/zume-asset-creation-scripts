@@ -13,6 +13,10 @@ Working files (safe to delete after a verified upload):
     <repo>/build/reference/
     <repo>/build/legacy/{lang}/           old slide-builder packer
 
+Language pack status (stays when one language's working directory is removed):
+
+    <repo>/build/language-status.md       columns: code, language, built, uploaded
+
 ``images/`` at the repo root stays tracked source art for gap fillers.
 """
 
@@ -40,6 +44,11 @@ def finished_dir(lang: str, root: Path | None = None) -> Path:
 def working_root(root: Path | None = None) -> Path:
     """Gitignored pipeline working tree (also the setuptools build/ name)."""
     return repo_root(root) / "build"
+
+
+def language_status_path(root: Path | None = None) -> Path:
+    """Language pack status table (code, language, built, uploaded)."""
+    return working_root(root) / "language-status.md"
 
 
 def lang_working_dir(lang: str, root: Path | None = None) -> Path:

@@ -9,7 +9,7 @@ description: Use when choosing where to write Zúme PDFs, Keynote, videos, or sc
 
 Finished uploads and working files both stay inside the **active repo checkout**. Agent Store holds notes/pointers, not deliverable binaries or capture packs.
 
-After a language upload is verified, delete that language’s `build/{lang}/` and `output/{lang}/`.
+After a language upload is verified, delete that language’s `build/{lang}/` and `output/{lang}/`. Leave `build/language-status.md` in place.
 
 ## Canonical paths
 
@@ -22,6 +22,7 @@ After a language upload is verified, delete that language’s `build/{lang}/` an
 | Capture packs | `<repo>/build/{lang}/captures/{type}/` (`videos` → `../../videos`) |
 | Comparison downloads | `<repo>/build/reference/` |
 | Legacy slide-builder packer | `<repo>/build/legacy/{lang}/` |
+| Language pack status | `<repo>/build/language-status.md` (columns `code`, `language`, `built`, `uploaded`) |
 | Git worktrees | `<repo>/.worktrees/<name>` for code only |
 | Agent Store | `internal/` notes, short `FULL-PATH` / `OUTPUT-PATH.txt` pointers |
 
@@ -34,7 +35,7 @@ Gap-filler art stays in tracked `images/`. Do not move it into `build/`.
 Ignored (never commit):
 
 - `output/` — finished PDF, Keynote, and PPTX
-- `build/` — working tree above, and Python packaging output
+- `build/` — working tree above, including `build/language-status.md`, and Python packaging output
 - `slide-builder/**/videos/`, legacy slide-builder language output dirs
 - `.env`, `.worktrees/`
 - `reference/` — leftover ignore for the old comparison folder; new comparisons go in `build/reference/`
