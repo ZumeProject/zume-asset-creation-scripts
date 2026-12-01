@@ -23,7 +23,7 @@ In-repo skills under [`skills/`](skills/). Cursor ignores `.cursor/`, so skills 
 2. **Keynote decks (`.key`)** — via `slides/assemble-keynote/` on macOS (not a CLI `--targets` value). `--promote` copies the finished deck here.
 3. **PPTX** — Keynote export during review (`File → Export To → PowerPoint`); required for publish. Do **not** restore `slides/assemble-pptx/`.
 
-Working files for a language live under gitignored `build/{lang}/` (videos, Typst intermediates, review reports, capture packs). Comparison files live under `build/reference/`. `output/{lang}/` should not hold videos, `build-*` dirs, or review reports.
+Working files for a language live under gitignored `build/{lang}/` (videos, Typst intermediates, review reports, capture packs). Comparison files live under `build/reference/`. The language pack status table is `build/language-status.md` (columns `code`, `language`, `built`, `uploaded`). `output/{lang}/` should not hold videos, `build-*` dirs, or review reports.
 
 **First step of every language build** is the readiness checklist. Agents must not skip it. `zume-assets build` / `build.py` auto-run it and **abort before Typst** when the Vimeo folder map is missing.
 
@@ -136,6 +136,7 @@ Two repo-root folders, both gitignored:
 - `<repo>/build/{lang}/` — videos, Typst intermediates (`{type}/`), review reports, capture packs (`captures/{type}/`)
 - `<repo>/build/reference/` — comparison downloads
 - `<repo>/build/legacy/{lang}/` — legacy slide-builder packer, if it is still run
+- `<repo>/build/language-status.md` — language pack status table (`code`, `language`, `built`, `uploaded`)
 
 **Gitignore policy:** `output/` and `build/` are ignored entirely. Do not commit PDFs, Keynote, PPTX, or videos. `images/` stays tracked source art for gap fillers. `manifest/review/` stays tracked (small master lists). `.env` stays gitignored. See the output-paths-worktrees skill.
 
@@ -161,6 +162,7 @@ Do **not** write finished PDFs or Keynote files into Agent Store `docs/` (or any
 
 ```
 build/{lang}/             gitignored working files (videos, Typst, review, captures)
+build/language-status.md  gitignored language pack status table
 build/reference/          comparison downloads
 output/{lang}/            gitignored PDF + Keynote + PPTX upload set
 manifest/                 course structure

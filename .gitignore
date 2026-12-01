@@ -33,7 +33,8 @@ __pycache__/
 
 # Distribution / packaging, and the pipeline working tree.
 # build/ holds videos, Typst intermediates, review reports, capture packs,
-# comparison files (build/reference/), and legacy packer output (build/legacy/).
+# comparison files (build/reference/), legacy packer output (build/legacy/),
+# and the language pack status table (build/language-status.md).
 # python -m build also writes here; do not run it while a language pack is in build/.
 dist/
 build/

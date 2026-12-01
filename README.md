@@ -46,7 +46,8 @@ python3 -m zume_assets build --lang en --type 10 --targets pdf --no-gap-fillers
 
 Finished PDF, Keynote, and PPTX land under `output/{lang}/`. Working files
 (Typst intermediates, videos, review reports, capture packs) land under
-gitignored `build/{lang}/`. See [AGENTS.md](AGENTS.md).
+gitignored `build/{lang}/`. The language pack status table is gitignored
+`build/language-status.md`. See [AGENTS.md](AGENTS.md).
 Do not copy final PDFs or Keynote into Agent Store `docs/`.
 
 Output for the 10-session English book:

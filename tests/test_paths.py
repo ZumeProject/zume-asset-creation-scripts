@@ -7,6 +7,7 @@ from zume_assets.paths import (
     capture_pack_dir,
     ensure_capture_videos_link,
     finished_dir,
+    language_status_path,
     legacy_project_dir,
     qr_dir,
     reference_dir,
@@ -39,6 +40,7 @@ def test_working_tree_layout(tmp_path: Path):
     )
     assert reference_dir(tmp_path) == tmp_path / "build" / "reference"
     assert legacy_project_dir("es", tmp_path) == tmp_path / "build" / "legacy" / "es"
+    assert language_status_path(tmp_path) == tmp_path / "build" / "language-status.md"
 
 
 def test_capture_videos_are_a_relative_link(tmp_path: Path):
