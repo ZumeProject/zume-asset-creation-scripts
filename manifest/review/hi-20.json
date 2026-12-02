@@ -1,0 +1,607 @@
+{
+  "lang": "hi",
+  "type": "20",
+  "locale": "hi",
+  "fetched_at": "2026-12-02T19:48:03Z",
+  "api_base": "https://api.zume.training/api/v1",
+  "site_base": "https://zume.training",
+  "manifest": "twenty_session.json",
+  "follow_redirects": false,
+  "checkins": [
+    {
+      "session": 1,
+      "code": "3354",
+      "kind": "c",
+      "qr_url": "https://zume.training/app/qr/?l=hi&c=3354",
+      "expected_redirect": "/checkin?code=3354",
+      "png_stem": "checkin-3354"
+    },
+    {
+      "session": 2,
+      "code": "4568",
+      "kind": "c",
+      "qr_url": "https://zume.training/app/qr/?l=hi&c=4568",
+      "expected_redirect": "/checkin?code=4568",
+      "png_stem": "checkin-4568"
+    },
+    {
+      "session": 3,
+      "code": "8767",
+      "kind": "c",
+      "qr_url": "https://zume.training/app/qr/?l=hi&c=8767",
+      "expected_redirect": "/checkin?code=8767",
+      "png_stem": "checkin-8767"
+    },
+    {
+      "session": 4,
+      "code": "6787",
+      "kind": "c",
+      "qr_url": "https://zume.training/app/qr/?l=hi&c=6787",
+      "expected_redirect": "/checkin?code=6787",
+      "png_stem": "checkin-6787"
+    },
+    {
+      "session": 5,
+      "code": "3450",
+      "kind": "c",
+      "qr_url": "https://zume.training/app/qr/?l=hi&c=3450",
+      "expected_redirect": "/checkin?code=3450",
+      "png_stem": "checkin-3450"
+    },
+    {
+      "session": 6,
+      "code": "2344",
+      "kind": "c",
+      "qr_url": "https://zume.training/app/qr/?l=hi&c=2344",
+      "expected_redirect": "/checkin?code=2344",
+      "png_stem": "checkin-2344"
+    },
+    {
+      "session": 7,
+      "code": "1116",
+      "kind": "c",
+      "qr_url": "https://zume.training/app/qr/?l=hi&c=1116",
+      "expected_redirect": "/checkin?code=1116",
+      "png_stem": "checkin-1116"
+    },
+    {
+      "session": 8,
+      "code": "5431",
+      "kind": "c",
+      "qr_url": "https://zume.training/app/qr/?l=hi&c=5431",
+      "expected_redirect": "/checkin?code=5431",
+      "png_stem": "checkin-5431"
+    },
+    {
+      "session": 9,
+      "code": "8768",
+      "kind": "c",
+      "qr_url": "https://zume.training/app/qr/?l=hi&c=8768",
+      "expected_redirect": "/checkin?code=8768",
+      "png_stem": "checkin-8768"
+    },
+    {
+      "session": 10,
+      "code": "2347",
+      "kind": "c",
+      "qr_url": "https://zume.training/app/qr/?l=hi&c=2347",
+      "expected_redirect": "/checkin?code=2347",
+      "png_stem": "checkin-2347"
+    },
+    {
+      "session": 11,
+      "code": "9434",
+      "kind": "c",
+      "qr_url": "https://zume.training/app/qr/?l=hi&c=9434",
+      "expected_redirect": "/checkin?code=9434",
+      "png_stem": "checkin-9434"
+    },
+    {
+      "session": 12,
+      "code": "2348",
+      "kind": "c",
+      "qr_url": "https://zume.training/app/qr/?l=hi&c=2348",
+      "expected_redirect": "/checkin?code=2348",
+      "png_stem": "checkin-2348"
+    },
+    {
+      "session": 13,
+      "code": "6785",
+      "kind": "c",
+      "qr_url": "https://zume.training/app/qr/?l=hi&c=6785",
+      "expected_redirect": "/checkin?code=6785",
+      "png_stem": "checkin-6785"
+    },
+    {
+      "session": 14,
+      "code": "9872",
+      "kind": "c",
+      "qr_url": "https://zume.training/app/qr/?l=hi&c=9872",
+      "expected_redirect": "/checkin?code=9872",
+      "png_stem": "checkin-9872"
+    },
+    {
+      "session": 15,
+      "code": "4327",
+      "kind": "c",
+      "qr_url": "https://zume.training/app/qr/?l=hi&c=4327",
+      "expected_redirect": "/checkin?code=4327",
+      "png_stem": "checkin-4327"
+    },
+    {
+      "session": 16,
+      "code": "2871",
+      "kind": "c",
+      "qr_url": "https://zume.training/app/qr/?l=hi&c=2871",
+      "expected_redirect": "/checkin?code=2871",
+      "png_stem": "checkin-2871"
+    },
+    {
+      "session": 17,
+      "code": "4328",
+      "kind": "c",
+      "qr_url": "https://zume.training/app/qr/?l=hi&c=4328",
+      "expected_redirect": "/checkin?code=4328",
+      "png_stem": "checkin-4328"
+    },
+    {
+      "session": 18,
+      "code": "6548",
+      "kind": "c",
+      "qr_url": "https://zume.training/app/qr/?l=hi&c=6548",
+      "expected_redirect": "/checkin?code=6548",
+      "png_stem": "checkin-6548"
+    },
+    {
+      "session": 19,
+      "code": "7657",
+      "kind": "c",
+      "qr_url": "https://zume.training/app/qr/?l=hi&c=7657",
+      "expected_redirect": "/checkin?code=7657",
+      "png_stem": "checkin-7657"
+    },
+    {
+      "session": 20,
+      "code": "2767",
+      "kind": "c",
+      "qr_url": "https://zume.training/app/qr/?l=hi&c=2767",
+      "expected_redirect": "/checkin?code=2767",
+      "png_stem": "checkin-2767"
+    }
+  ],
+  "videos": [
+    {
+      "key": "1",
+      "kind": "v",
+      "title": "परमेश्वर आम लोगों को इस्तेमाल करता है",
+      "vimeoId": "298168382",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=1",
+      "expected_redirect": "/app/video?v=1&l=hi",
+      "png_stem": "video-1"
+    },
+    {
+      "key": "2",
+      "kind": "v",
+      "title": "शिष्य और कलीसिया की एक साधारण परिभाषा",
+      "vimeoId": "298168403",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=2",
+      "expected_redirect": "/app/video?v=2&l=hi",
+      "png_stem": "video-2"
+    },
+    {
+      "key": "3",
+      "kind": "v",
+      "title": "आत्मिक सांस लेना परमेश्वर की सुनना और आज्ञा पालन करना है",
+      "vimeoId": "298168431",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=3",
+      "expected_redirect": "/app/video?v=3&l=hi",
+      "png_stem": "video-3"
+    },
+    {
+      "key": "4",
+      "kind": "v",
+      "title": "सोप्स (SOAPS) बाइबल पठन",
+      "vimeoId": "942190910",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=4",
+      "expected_redirect": "/app/video?v=4&l=hi",
+      "png_stem": "video-4"
+    },
+    {
+      "key": "5",
+      "kind": "v",
+      "title": "जवाबदेही समूह",
+      "vimeoId": "942190923",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=5",
+      "expected_redirect": "/app/video?v=5&l=hi",
+      "png_stem": "video-5"
+    },
+    {
+      "key": "6",
+      "kind": "v",
+      "title": "उपभोगता बनाम उत्पादक जीवनशैली",
+      "vimeoId": "296502329",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=6",
+      "expected_redirect": "/app/video?v=6&l=hi",
+      "png_stem": "video-6"
+    },
+    {
+      "key": "7",
+      "kind": "v",
+      "title": "प्रार्थना में एक घंटा कैसे बिताएं",
+      "vimeoId": "942190933",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=7",
+      "expected_redirect": "/app/video?v=7&l=hi",
+      "png_stem": "video-7"
+    },
+    {
+      "key": "8",
+      "kind": "v",
+      "title": "संबंधात्मक भंडारी - 100 की सूची",
+      "vimeoId": "942190947",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=8",
+      "expected_redirect": "/app/video?v=8&l=hi",
+      "png_stem": "video-8"
+    },
+    {
+      "key": "9",
+      "kind": "v",
+      "title": "राज्य का अर्थप्रबंध",
+      "vimeoId": "298168444",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=9",
+      "expected_redirect": "/app/video?v=9&l=hi",
+      "png_stem": "video-9"
+    },
+    {
+      "key": "10",
+      "kind": "v",
+      "title": "सुसमाचार और इसे कैसे साझा करें",
+      "vimeoId": "298168478",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=10",
+      "expected_redirect": "/app/video?v=10&l=hi",
+      "png_stem": "video-10"
+    },
+    {
+      "key": "11",
+      "kind": "v",
+      "title": "बपतिस्मा और यह कैसे करना है",
+      "vimeoId": "942190961",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=11",
+      "expected_redirect": "/app/video?v=11&l=hi",
+      "png_stem": "video-11"
+    },
+    {
+      "key": "12",
+      "kind": "v",
+      "title": "3-मिनट की गवाही तैयार करें",
+      "vimeoId": "942190966",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=12",
+      "expected_redirect": "/app/video?v=12&l=hi",
+      "png_stem": "video-12"
+    },
+    {
+      "key": "13",
+      "kind": "v",
+      "title": "सबसे महान आशीष को प्रक्षेपित करने का दर्शन",
+      "vimeoId": "298168465",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=13",
+      "expected_redirect": "/app/video?v=13&l=hi",
+      "png_stem": "video-13"
+    },
+    {
+      "key": "14",
+      "kind": "v",
+      "title": "डकलिंग (बत्तख के चूजे) शिष्यत्व - तुरंत अगुवाई करना",
+      "vimeoId": "298168485",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=14",
+      "expected_redirect": "/app/video?v=14&l=hi",
+      "png_stem": "video-14"
+    },
+    {
+      "key": "15",
+      "kind": "v",
+      "title": "आंखें यह देखने के लिए कि राज्य कहां नहीं है",
+      "vimeoId": "298371798",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=15",
+      "expected_redirect": "/app/video?v=15&l=hi",
+      "png_stem": "video-15"
+    },
+    {
+      "key": "16",
+      "kind": "v",
+      "title": "प्रभु भोज और इसकी अगुवाई कैसे की जाएं",
+      "vimeoId": "942190974",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=16",
+      "expected_redirect": "/app/video?v=16&l=hi",
+      "png_stem": "video-16"
+    },
+    {
+      "key": "17",
+      "kind": "v",
+      "title": "प्रार्थना चलन और इसे कैसे करना है",
+      "vimeoId": "942190987",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=17",
+      "expected_redirect": "/app/video?v=17&l=hi",
+      "png_stem": "video-17"
+    },
+    {
+      "key": "18",
+      "kind": "v",
+      "title": "शांति का मनुष्य और उसे कैसे खोजें",
+      "vimeoId": "299237118",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=18",
+      "expected_redirect": "/app/video?v=18&l=hi",
+      "png_stem": "video-18"
+    },
+    {
+      "key": "19",
+      "kind": "v",
+      "title": "विश्वासयोग्यता ज्ञान से बेहतर है",
+      "vimeoId": "298371807",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=19",
+      "expected_redirect": "/app/video?v=19&l=hi",
+      "png_stem": "video-19"
+    },
+    {
+      "key": "21",
+      "kind": "v",
+      "title": "3/3 समूह बैठक (मीटिंग) पैटर्न",
+      "vimeoId": "357966974",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=21",
+      "expected_redirect": "/app/video?v=21&l=hi",
+      "png_stem": "video-21"
+    },
+    {
+      "key": "22",
+      "kind": "v",
+      "title": "परिपक्व शिष्यों के निर्माण हेतु साइकिल प्रशिक्षण",
+      "vimeoId": "298168508",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=22",
+      "expected_redirect": "/app/video?v=22&l=hi",
+      "png_stem": "video-22"
+    },
+    {
+      "key": "23",
+      "kind": "v",
+      "title": "लीडरशिप (नेतृत्व) सेल्स",
+      "vimeoId": "298168529",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=23",
+      "expected_redirect": "/app/video?v=23&l=hi",
+      "png_stem": "video-23"
+    },
+    {
+      "key": "24",
+      "kind": "v",
+      "title": "गैर-अनुक्रमिक बढ़ोतरी की उम्मीद रखें",
+      "vimeoId": "298168548",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=24",
+      "expected_redirect": "/app/video?v=24&l=hi",
+      "png_stem": "video-24"
+    },
+    {
+      "key": "25",
+      "kind": "v",
+      "title": "गुणात्मक वृद्धि की गति अन्तर पैदा करती है।",
+      "vimeoId": "298168572",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=25",
+      "expected_redirect": "/app/video?v=25&l=hi",
+      "png_stem": "video-25"
+    },
+    {
+      "key": "26",
+      "kind": "v",
+      "title": "सदैव दो चर्च (कलीसियाओं) का हिस्सा",
+      "vimeoId": "298371817",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=26",
+      "expected_redirect": "/app/video?v=26&l=hi",
+      "png_stem": "video-26"
+    },
+    {
+      "key": "28",
+      "kind": "v",
+      "title": "कोचिंग चेकलिस्ट",
+      "vimeoId": "942190992",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=28",
+      "expected_redirect": "/app/video?v=28&l=hi",
+      "png_stem": "video-28"
+    },
+    {
+      "key": "29",
+      "kind": "v",
+      "title": "नेटवर्क में लीडरशिप (नेतृत्व)",
+      "vimeoId": "298168618",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=29",
+      "expected_redirect": "/app/video?v=29&l=hi",
+      "png_stem": "video-29"
+    },
+    {
+      "key": "30",
+      "kind": "v",
+      "title": "सहकर्मी सलाह समूह",
+      "vimeoId": "942191010",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=30",
+      "expected_redirect": "/app/video?v=30&l=hi",
+      "png_stem": "video-30"
+    },
+    {
+      "key": "33",
+      "kind": "v",
+      "title": "3- सर्कल्स सुसमाचार प्रस्तुति",
+      "vimeoId": "1131215195",
+      "youtubeId": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&v=33",
+      "expected_redirect": "/app/video?v=33&l=hi",
+      "png_stem": "video-33"
+    }
+  ],
+  "activities": [
+    {
+      "key": "33group",
+      "kind": "a",
+      "title": "3/3 समूह बैठक",
+      "qr_url": "https://zume.training/app/qr/?l=hi&a=33group",
+      "expected_redirect": "/activities/33group",
+      "png_stem": "activity-33group"
+    },
+    {
+      "key": "3monthplan",
+      "kind": "a",
+      "title": "Three Month Plan",
+      "qr_url": "https://zume.training/app/qr/?l=hi&a=3monthplan",
+      "expected_redirect": "/auth/login",
+      "png_stem": "activity-3monthplan"
+    },
+    {
+      "key": "4fields",
+      "kind": "a",
+      "title": "चार फील्ड नैदानिक आरेख",
+      "qr_url": "https://zume.training/app/qr/?l=hi&a=4fields",
+      "expected_redirect": "/activities/4fields",
+      "png_stem": "activity-4fields"
+    },
+    {
+      "key": "accountability",
+      "kind": "a",
+      "title": "जवाबदेही समूह",
+      "qr_url": "https://zume.training/app/qr/?l=hi&a=accountability",
+      "expected_redirect": "/activities/accountability",
+      "png_stem": "activity-accountability"
+    },
+    {
+      "key": "blessprayer",
+      "kind": "a",
+      "title": "BLESS प्रार्थना",
+      "qr_url": "https://zume.training/app/qr/?l=hi&a=blessprayer",
+      "expected_redirect": "/activities/blessprayer",
+      "png_stem": "activity-blessprayer"
+    },
+    {
+      "key": "coachingchecklist",
+      "kind": "a",
+      "title": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&a=coachingchecklist",
+      "expected_redirect": "/activities/coachingchecklist",
+      "png_stem": "activity-coachingchecklist"
+    },
+    {
+      "key": "genmapping",
+      "kind": "a",
+      "title": "जनरेशनल मैपिंग (पीढ़ी मानचित्रण)",
+      "qr_url": "https://zume.training/app/qr/?l=hi&a=genmapping",
+      "expected_redirect": "/activities/genmapping",
+      "png_stem": "activity-genmapping"
+    },
+    {
+      "key": "getacoach",
+      "kind": "a",
+      "title": null,
+      "qr_url": "https://zume.training/app/qr/?l=hi&a=getacoach",
+      "expected_redirect": "/get-a-coach",
+      "png_stem": "activity-getacoach"
+    },
+    {
+      "key": "join_the_community",
+      "kind": "a",
+      "title": "समुदाय में शामिल हो जाएँ",
+      "qr_url": "https://zume.training/app/qr/?l=hi&a=join_the_community",
+      "expected_redirect": "/join-the-community",
+      "png_stem": "activity-join_the_community"
+    },
+    {
+      "key": "listof100",
+      "kind": "a",
+      "title": "100 की अपनी खुद की सूची बनाएँ",
+      "qr_url": "https://zume.training/app/qr/?l=hi&a=listof100",
+      "expected_redirect": "/activities/listof100",
+      "png_stem": "activity-listof100"
+    },
+    {
+      "key": "lordssupper",
+      "kind": "a",
+      "title": "प्रभु भोज",
+      "qr_url": "https://zume.training/app/qr/?l=hi&a=lordssupper",
+      "expected_redirect": "/activities/lordssupper",
+      "png_stem": "activity-lordssupper"
+    },
+    {
+      "key": "peermentoring",
+      "kind": "a",
+      "title": "सहकर्मी सलाह समूह",
+      "qr_url": "https://zume.training/app/qr/?l=hi&a=peermentoring",
+      "expected_redirect": "/activities/peermentoring",
+      "png_stem": "activity-peermentoring"
+    },
+    {
+      "key": "prayercycle",
+      "kind": "a",
+      "title": "प्रार्थना चक्र",
+      "qr_url": "https://zume.training/app/qr/?l=hi&a=prayercycle",
+      "expected_redirect": "/activities/prayercycle",
+      "png_stem": "activity-prayercycle"
+    },
+    {
+      "key": "prayerwalking",
+      "kind": "a",
+      "title": "प्रार्थना यात्रा",
+      "qr_url": "https://zume.training/app/qr/?l=hi&a=prayerwalking",
+      "expected_redirect": "/activities/prayerwalking",
+      "png_stem": "activity-prayerwalking"
+    },
+    {
+      "key": "sharegospel",
+      "kind": "a",
+      "title": "सुसमाचार साझा करना",
+      "qr_url": "https://zume.training/app/qr/?l=hi&a=sharegospel",
+      "expected_redirect": "/activities/sharegospel",
+      "png_stem": "activity-sharegospel"
+    },
+    {
+      "key": "sharetestimony",
+      "kind": "a",
+      "title": "3 मिनट की गवाही",
+      "qr_url": "https://zume.training/app/qr/?l=hi&a=sharetestimony",
+      "expected_redirect": "/activities/sharetestimony",
+      "png_stem": "activity-sharetestimony"
+    },
+    {
+      "key": "soaps",
+      "kind": "a",
+      "title": "S.O.A.P.S. बाइबल पढ़ना",
+      "qr_url": "https://zume.training/app/qr/?l=hi&a=soaps",
+      "expected_redirect": "/activities/soaps",
+      "png_stem": "activity-soaps"
+    }
+  ],
+  "counts": {
+    "checkins": 20,
+    "videos": 29,
+    "activities": 17
+  }
+}
