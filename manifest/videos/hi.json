@@ -1,0 +1,249 @@
+{
+  "aliases": {
+    "20": {
+      "from": "19",
+      "reason": "t20_b / Faithfulness slot; folder has 19 only"
+    }
+  },
+  "downloaded_at": "2026-12-02T19:24:52.412223+00:00",
+  "folder_id": "269510",
+  "folder_url": "https://vimeo.com/user/75461893/folder/269510",
+  "language_code": "hi",
+  "source": "vimeo",
+  "user_id": "75461893",
+  "video_count": 33,
+  "videos": {
+    "1": {
+      "bytes": 32147146,
+      "file": "1.mp4",
+      "quality": "hd",
+      "title": "01_hi_जुमे_में_स्वागत है",
+      "vimeo_id": "298168382"
+    },
+    "10": {
+      "bytes": 40649209,
+      "file": "10.mp4",
+      "quality": "hd",
+      "title": "10_hi_सुसमाचार",
+      "vimeo_id": "298168478"
+    },
+    "11": {
+      "bytes": 11057089,
+      "file": "11.mp4",
+      "quality": "hd",
+      "title": "11_hi_बपतिस्मा.mp4",
+      "vimeo_id": "942190961"
+    },
+    "12": {
+      "bytes": 17009263,
+      "file": "12.mp4",
+      "quality": "hd",
+      "title": "12_hi_तीन मिनट की गवाही.mp4",
+      "vimeo_id": "942190966"
+    },
+    "13": {
+      "bytes": 35963403,
+      "file": "13.mp4",
+      "quality": "hd",
+      "title": "13_hi_महान आशीषें",
+      "vimeo_id": "298168465"
+    },
+    "14": {
+      "bytes": 23250161,
+      "file": "14.mp4",
+      "quality": "hd",
+      "title": "14_hi_पंजीकृत करें",
+      "vimeo_id": "298168485"
+    },
+    "15": {
+      "bytes": 51635372,
+      "file": "15.mp4",
+      "quality": "hd",
+      "title": "15_hi_देखने को आँखें",
+      "vimeo_id": "298371798"
+    },
+    "16": {
+      "bytes": 18388045,
+      "file": "16.mp4",
+      "quality": "hd",
+      "title": "16_hi_प्रभु भोज.mp4",
+      "vimeo_id": "942190974"
+    },
+    "17": {
+      "bytes": 63051520,
+      "file": "17.mp4",
+      "quality": "hd",
+      "title": "17_hi_प्रार्थना में चलना.mp4",
+      "vimeo_id": "942190987"
+    },
+    "18": {
+      "bytes": 35029867,
+      "file": "18.mp4",
+      "quality": "hd",
+      "title": "18_hi_मेल कराने वाले मनुष्य",
+      "vimeo_id": "299237118"
+    },
+    "19": {
+      "bytes": 18615556,
+      "file": "19.mp4",
+      "quality": "hd",
+      "title": "19_hi_वफादारी",
+      "vimeo_id": "298371807"
+    },
+    "2": {
+      "bytes": 38525878,
+      "file": "2.mp4",
+      "quality": "hd",
+      "title": "02_hi_उन्हें_आज्ञाकारिता_सिखाओ",
+      "vimeo_id": "298168403"
+    },
+    "20": {
+      "aliased": true,
+      "bytes": 18615556,
+      "file": "20.mp4",
+      "quality": "hd",
+      "title": "19_hi_वफादारी",
+      "vimeo_id": "298371807"
+    },
+    "21": {
+      "bytes": 70305501,
+      "file": "21.mp4",
+      "quality": "hd",
+      "title": "21_hI_3_3_ग्रुप_लाइव",
+      "vimeo_id": "357966974"
+    },
+    "22": {
+      "bytes": 37999013,
+      "file": "22.mp4",
+      "quality": "hd",
+      "title": "22_hi_प्रशिक्षणचक्र",
+      "vimeo_id": "298168508"
+    },
+    "23": {
+      "bytes": 22509260,
+      "file": "23.mp4",
+      "quality": "hd",
+      "title": "23_hi_नेतृत्व_की_ईकाई",
+      "vimeo_id": "298168529"
+    },
+    "24": {
+      "bytes": 33878883,
+      "file": "24.mp4",
+      "quality": "hd",
+      "title": "24_hi_क्रमबद्धताहीन",
+      "vimeo_id": "298168548"
+    },
+    "25": {
+      "bytes": 34240988,
+      "file": "25.mp4",
+      "quality": "hd",
+      "title": "24_hi_गति",
+      "vimeo_id": "298168572"
+    },
+    "26": {
+      "bytes": 35087575,
+      "file": "26.mp4",
+      "quality": "hd",
+      "title": "26_hi_दो कलीसियायों के भाग",
+      "vimeo_id": "298371817"
+    },
+    "28": {
+      "bytes": 8205994,
+      "file": "28.mp4",
+      "quality": "hd",
+      "title": "28_hi_कोचिंग चेकलिस्ट.mp4",
+      "vimeo_id": "942190992"
+    },
+    "29": {
+      "bytes": 41962636,
+      "file": "29.mp4",
+      "quality": "hd",
+      "title": "29_hi_नेटवर्क में अगुवाई",
+      "vimeo_id": "298168618"
+    },
+    "3": {
+      "bytes": 41217320,
+      "file": "3.mp4",
+      "quality": "hd",
+      "title": "03_hi_आति्मक_सांस_लेना",
+      "vimeo_id": "298168431"
+    },
+    "30": {
+      "bytes": 27915937,
+      "file": "30.mp4",
+      "quality": "hd",
+      "title": "30_hi_वरिष्ठ लोगों की राय.mp4",
+      "vimeo_id": "942191010"
+    },
+    "33": {
+      "bytes": 22487669,
+      "file": "33.mp4",
+      "quality": "hd",
+      "title": "33_hi_3_Circles.mp4",
+      "vimeo_id": "1131215195"
+    },
+    "4": {
+      "bytes": 13890720,
+      "file": "4.mp4",
+      "quality": "hd",
+      "title": "04_hi_बाईबल अध्ययन के माध्यम.mp4",
+      "vimeo_id": "942190910"
+    },
+    "5": {
+      "bytes": 8762855,
+      "file": "5.mp4",
+      "quality": "hd",
+      "title": "05_hi_जवाबदेही समूह.mp4",
+      "vimeo_id": "942190923"
+    },
+    "6": {
+      "bytes": 47481782,
+      "file": "6.mp4",
+      "quality": "hd",
+      "title": "06_hi_निर्माता_विरूद्ध_ग्राहक",
+      "vimeo_id": "296502329"
+    },
+    "68": {
+      "bytes": 65087881,
+      "file": "68.mp4",
+      "quality": "hd",
+      "title": "68_Zume_4_Relationships_Hindi",
+      "vimeo_id": "749793588"
+    },
+    "69": {
+      "bytes": 19033823,
+      "file": "69.mp4",
+      "quality": "hd",
+      "title": "69_hi_नीरीक्षण",
+      "vimeo_id": "298168639"
+    },
+    "7": {
+      "bytes": 14280975,
+      "file": "7.mp4",
+      "quality": "hd",
+      "title": "07_hi_प्रार्थना चक्र.mp4",
+      "vimeo_id": "942190933"
+    },
+    "70": {
+      "bytes": 32550442,
+      "file": "70.mp4",
+      "quality": "hd",
+      "title": "70_hi_जुमे_कैसे_काम_करता_है",
+      "vimeo_id": "298168735"
+    },
+    "8": {
+      "bytes": 9856296,
+      "file": "8.mp4",
+      "quality": "hd",
+      "title": "08_hi_100 की सूची.mp4",
+      "vimeo_id": "942190947"
+    },
+    "9": {
+      "bytes": 18948468,
+      "file": "9.mp4",
+      "quality": "hd",
+      "title": "09_hi_आति्मक अर्थव्यवस्था",
+      "vimeo_id": "298168444"
+    }
+  }
+}

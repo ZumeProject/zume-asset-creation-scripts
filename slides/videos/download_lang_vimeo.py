@@ -10,7 +10,12 @@ Requires env (or slide-builder/.env / repo .env):
   VIMEO_CLIENT_SECRET (or VIMEO_CLIENT_SECRETS)
 
 Writes numbered files to --out (default: build/{lang}/videos/{id}.mp4) plus
-SOURCE.json provenance so assemble can refuse GCS / stale caches.
+SOURCE.json provenance so assemble can refuse GCS / stale caches. With the
+default --out it also writes the tracked copy manifest/videos/{lang}.json
+(no absolute paths) — commit it so the Vimeo ids survive emptying build/.
+
+When the folder holds two uploads with the same training number, the id in
+manifest/videos/{lang}.json wins; with no committed record, the newest upload.
 """
 from __future__ import annotations
 
@@ -32,7 +37,10 @@ from vimeo_folder import (  # noqa: E402
     EN_VIMEO_USER_ID,
     assert_en_folder_id,
     folder_id_for_language,
+    load_committed_source,
     numeric_id_from_title,
+    pick_one_per_number,
+    write_committed_source,
     write_provenance,
 )
 
@@ -112,7 +120,7 @@ def list_folder_videos(client, folder_id: str) -> list[dict[str, Any]]:
                 params={
                     "page": page,
                     "per_page": 100,
-                    "fields": "uri,name,duration,link",
+                    "fields": "uri,name,duration,link,created_time",
                 },
             )
             if response.status_code >= 400:
@@ -300,6 +308,12 @@ def main(argv: list[str] | None = None) -> int:
 
     client = get_client()
     videos = list_folder_videos(client, folder_id)
+    pinned = load_committed_source(lang)
+    if pinned and str(pinned.get("folder_id") or "") != str(folder_id):
+        pinned = None
+    videos, duplicate_notes = pick_one_per_number(videos, pinned=pinned)
+    for note in duplicate_notes:
+        print(f"duplicate {note}", flush=True)
     print(
         f"lang={lang} name={display_name!r} folder={folder_url} videos={len(videos)}",
         flush=True,
@@ -354,8 +368,17 @@ def main(argv: list[str] | None = None) -> int:
     }
     if aliases:
         provenance["aliases"] = aliases
+    if duplicate_notes:
+        provenance["duplicates"] = duplicate_notes
     path = write_provenance(out_dir, provenance)
     print(f"wrote provenance {path} ({len(by_training)} numbered videos)", flush=True)
+    if args.out is None:
+        committed = write_committed_source(lang, provenance)
+        print(
+            f"wrote committed provenance {committed.relative_to(REPO_ROOT)} "
+            "(commit this file)",
+            flush=True,
+        )
 
     failed = [r for r in results if r.get("status") not in {"downloaded", "cached", "skip"}]
     if failed:

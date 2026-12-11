@@ -27,7 +27,19 @@ python3 slides/videos/download_en_vimeo.py --out build/en/videos
 
 Writes numbered `build/{lang}/videos/{id}.mp4` plus `SOURCE.json` provenance
 (`source=vimeo`, `folder_id`, optional `language_code`). That directory is
-gitignored (`build/`).
+gitignored (`build/`). With the default output directory the download also
+writes the tracked copy `manifest/videos/{lang}.json` (no absolute paths) —
+commit it. Review and prereqs read it first.
+
+When a folder has two uploads with the same training number, the id in
+`manifest/videos/{lang}.json` wins; with no committed record, the newest upload.
+
+Seed the tracked copy from an existing download without the network:
+
+```bash
+python3 slides/videos/sync_source_manifest.py --lang ru
+python3 slides/videos/sync_source_manifest.py --all
+```
 
 If the folder has `19` but not `20`, `download_lang_vimeo.py` aliases `20.mp4`
 from `19.mp4` (Faithfulness / `t20_b`).

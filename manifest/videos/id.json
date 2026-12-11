@@ -1,0 +1,242 @@
+{
+  "aliases": {
+    "20": {
+      "from": "19",
+      "reason": "t20_b / Faithfulness slot; folder has 19 only"
+    }
+  },
+  "downloaded_at": "2026-12-04T21:05:50.497681+00:00",
+  "folder_id": "269511",
+  "folder_url": "https://vimeo.com/user/75461893/folder/269511",
+  "language_code": "id",
+  "source": "vimeo",
+  "user_id": "75461893",
+  "video_count": 32,
+  "videos": {
+    "1": {
+      "bytes": 33972381,
+      "file": "1.mp4",
+      "quality": "hd",
+      "title": "01 - in - Selamat Datang di Zúme",
+      "vimeo_id": "299189365"
+    },
+    "10": {
+      "bytes": 43002975,
+      "file": "10.mp4",
+      "quality": "hd",
+      "title": "10 - in - Injil",
+      "vimeo_id": "299534329"
+    },
+    "11": {
+      "bytes": 11886273,
+      "file": "11.mp4",
+      "quality": "hd",
+      "title": "11_in_Zume-Baptism.mp4",
+      "vimeo_id": "1164353307"
+    },
+    "12": {
+      "bytes": 17967411,
+      "file": "12.mp4",
+      "quality": "hd",
+      "title": "12_in_Zume-ThreeMinuteTestimony.mp4",
+      "vimeo_id": "1164353323"
+    },
+    "13": {
+      "bytes": 42009484,
+      "file": "13.mp4",
+      "quality": "hd",
+      "title": "13 - in - Berkah Terbesar",
+      "vimeo_id": "299594192"
+    },
+    "14": {
+      "bytes": 25036124,
+      "file": "14.mp4",
+      "quality": "hd",
+      "title": "14 - in - Pemuridan Anak Bebek",
+      "vimeo_id": "299599051"
+    },
+    "15": {
+      "bytes": 57713386,
+      "file": "15.mp4",
+      "quality": "hd",
+      "title": "15 - in - Mata Untuk Melihat",
+      "vimeo_id": "299677375"
+    },
+    "16": {
+      "bytes": 20328389,
+      "file": "16.mp4",
+      "quality": "hd",
+      "title": "16_in_Zume-LordsSupper.mp4",
+      "vimeo_id": "1164353339"
+    },
+    "17": {
+      "bytes": 66697415,
+      "file": "17.mp4",
+      "quality": "hd",
+      "title": "17_in_Zume-PrayerWalking.mp4",
+      "vimeo_id": "1164353356"
+    },
+    "18": {
+      "bytes": 36088396,
+      "file": "18.mp4",
+      "quality": "hd",
+      "title": "18 - in - Orang Damai",
+      "vimeo_id": "299764463"
+    },
+    "19": {
+      "bytes": 20766285,
+      "file": "19.mp4",
+      "quality": "hd",
+      "title": "19 - in - Kesetiaan",
+      "vimeo_id": "299925089"
+    },
+    "2": {
+      "bytes": 39618715,
+      "file": "2.mp4",
+      "quality": "hd",
+      "title": "02 - in - Ajarlah Mereka Untuk Mematuhi",
+      "vimeo_id": "299154002"
+    },
+    "20": {
+      "aliased": true,
+      "bytes": 20766285,
+      "file": "20.mp4",
+      "quality": "hd",
+      "title": "19 - in - Kesetiaan",
+      "vimeo_id": "299925089"
+    },
+    "21": {
+      "bytes": 7349947,
+      "file": "21.mp4",
+      "quality": "hd",
+      "title": "21 - in - Kelompok 3 3",
+      "vimeo_id": "298113054"
+    },
+    "22": {
+      "bytes": 40805396,
+      "file": "22.mp4",
+      "quality": "hd",
+      "title": "22 - in - Siklus Pelatihan",
+      "vimeo_id": "299603881"
+    },
+    "23": {
+      "bytes": 23291295,
+      "file": "23.mp4",
+      "quality": "hd",
+      "title": "23 - in - Sel Kepemimpinan",
+      "vimeo_id": "299945751"
+    },
+    "24": {
+      "bytes": 35877870,
+      "file": "24.mp4",
+      "quality": "hd",
+      "title": "24 - in - Non-Sequential",
+      "vimeo_id": "299988078"
+    },
+    "25": {
+      "bytes": 34776411,
+      "file": "25.mp4",
+      "quality": "hd",
+      "title": "25 - in - Kecepatan",
+      "vimeo_id": "300199588"
+    },
+    "26": {
+      "bytes": 37159789,
+      "file": "26.mp4",
+      "quality": "hd",
+      "title": "26 - in - Bagian Dari Dua Jemaah Allah",
+      "vimeo_id": "300234972"
+    },
+    "28": {
+      "bytes": 9184851,
+      "file": "28.mp4",
+      "quality": "hd",
+      "title": "28_in_Zume-CoachingChecklist.mp4",
+      "vimeo_id": "1164353367"
+    },
+    "29": {
+      "bytes": 44421667,
+      "file": "29.mp4",
+      "quality": "hd",
+      "title": "29 - in - Kepemimpinan Dalam Jaringan",
+      "vimeo_id": "300223951"
+    },
+    "3": {
+      "bytes": 42442707,
+      "file": "3.mp4",
+      "quality": "hd",
+      "title": "03 - in - Bernafas Secara Rohani",
+      "vimeo_id": "299188634"
+    },
+    "30": {
+      "bytes": 29590430,
+      "file": "30.mp4",
+      "quality": "hd",
+      "title": "30_in_Zume-PeerMentoring.mp4",
+      "vimeo_id": "1164353382"
+    },
+    "33": {
+      "bytes": 22467921,
+      "file": "33.mp4",
+      "quality": "hd",
+      "title": "33-in-Zume - 3 Circles.mp4",
+      "vimeo_id": "1164353391"
+    },
+    "4": {
+      "bytes": 14976638,
+      "file": "4.mp4",
+      "quality": "hd",
+      "title": "04_in_Zume-SOAPS.mp4",
+      "vimeo_id": "1164353242"
+    },
+    "5": {
+      "bytes": 9896381,
+      "file": "5.mp4",
+      "quality": "hd",
+      "title": "05_in_Zume-AccountabilityGroups.mp4",
+      "vimeo_id": "1164353255"
+    },
+    "6": {
+      "bytes": 51537870,
+      "file": "6.mp4",
+      "quality": "hd",
+      "title": "06 - in - Produsen Bukan Konsumen",
+      "vimeo_id": "299593767"
+    },
+    "69": {
+      "bytes": 20008602,
+      "file": "69.mp4",
+      "quality": "hd",
+      "title": "69 - in - Peninjauan Luas",
+      "vimeo_id": "300235039"
+    },
+    "7": {
+      "bytes": 15421367,
+      "file": "7.mp4",
+      "quality": "hd",
+      "title": "07_in_Zume-PrayerCycle.mp4",
+      "vimeo_id": "1164353278"
+    },
+    "70": {
+      "bytes": 34809326,
+      "file": "70.mp4",
+      "quality": "hd",
+      "title": "70 - in - Bagaimana Cara Kerja Zúme",
+      "vimeo_id": "300234575"
+    },
+    "8": {
+      "bytes": 10153101,
+      "file": "8.mp4",
+      "quality": "hd",
+      "title": "08_in_Zume-Listof100.mp4",
+      "vimeo_id": "1164353295"
+    },
+    "9": {
+      "bytes": 20886939,
+      "file": "9.mp4",
+      "quality": "hd",
+      "title": "09 - in - Kebutuhan Rohani",
+      "vimeo_id": "299341155"
+    }
+  }
+}

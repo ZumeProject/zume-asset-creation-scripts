@@ -5,6 +5,7 @@ from pathlib import Path
 from zume_assets.paths import (
     book_path,
     capture_pack_dir,
+    committed_video_source,
     ensure_capture_videos_link,
     finished_dir,
     language_status_path,
@@ -14,6 +15,7 @@ from zume_assets.paths import (
     report_dir,
     source_json,
     typst_build_dir,
+    video_source_path,
     videos_dir,
 )
 from zume_assets.review.paths import build_dir
@@ -58,3 +60,14 @@ def test_gitignore_covers_build_and_output():
     assert "\noutput/\n" in text or text.startswith("output/\n") or "\noutput/\n" in f"\n{text}"
     assert "\nbuild/\n" in f"\n{text}"
     assert "\nreference/\n" in f"\n{text}"
+
+
+def test_committed_video_source_read_first(tmp_path: Path):
+    committed = committed_video_source("RU", tmp_path)
+    assert committed == tmp_path / "manifest" / "videos" / "ru.json"
+    # No committed record yet: fall back to the build working copy.
+    assert video_source_path("ru", tmp_path) == source_json("ru", tmp_path)
+    committed.parent.mkdir(parents=True)
+    committed.write_text("{}", encoding="utf-8")
+    assert video_source_path("ru", tmp_path) == committed
+

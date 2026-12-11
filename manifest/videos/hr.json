@@ -1,0 +1,235 @@
+{
+  "aliases": {
+    "20": {
+      "from": "19",
+      "reason": "t20_b / Faithfulness slot; folder has 19 only"
+    }
+  },
+  "downloaded_at": "2026-12-04T17:47:50.301122+00:00",
+  "folder_id": "4037745",
+  "folder_url": "https://vimeo.com/user/75461893/folder/4037745",
+  "language_code": "hr",
+  "source": "vimeo",
+  "user_id": "75461893",
+  "video_count": 31,
+  "videos": {
+    "1": {
+      "bytes": 34307381,
+      "file": "1.mp4",
+      "quality": "hd",
+      "title": "01_hr_dobrodošli_u_zume",
+      "vimeo_id": "531085585"
+    },
+    "10": {
+      "bytes": 43267575,
+      "file": "10.mp4",
+      "quality": "hd",
+      "title": "10_hr_evandelje",
+      "vimeo_id": "531086145"
+    },
+    "11": {
+      "bytes": 5938489,
+      "file": "11.mp4",
+      "quality": "hd",
+      "title": "11_hr_krstenje",
+      "vimeo_id": "531089395"
+    },
+    "12": {
+      "bytes": 7383010,
+      "file": "12.mp4",
+      "quality": "hd",
+      "title": "12_hr_3_minutno_svjedocanstvo",
+      "vimeo_id": "531089556"
+    },
+    "13": {
+      "bytes": 46155197,
+      "file": "13.mp4",
+      "quality": "hd",
+      "title": "13_hr_najveci_blagoslov",
+      "vimeo_id": "531086252"
+    },
+    "14": {
+      "bytes": 26778771,
+      "file": "14.mp4",
+      "quality": "hd",
+      "title": "14_hr_pacje_ucenistvo",
+      "vimeo_id": "531086372"
+    },
+    "15": {
+      "bytes": 57875902,
+      "file": "15.mp4",
+      "quality": "hd",
+      "title": "15_hr_oci_da_vidimo",
+      "vimeo_id": "531086462"
+    },
+    "16": {
+      "bytes": 5622611,
+      "file": "16.mp4",
+      "quality": "hd",
+      "title": "16_hr_gospodnja_vecera",
+      "vimeo_id": "531089626"
+    },
+    "17": {
+      "bytes": 15513643,
+      "file": "17.mp4",
+      "quality": "hd",
+      "title": "17_hr_molitvena_setnja",
+      "vimeo_id": "531089757"
+    },
+    "18": {
+      "bytes": 38049682,
+      "file": "18.mp4",
+      "quality": "hd",
+      "title": "18_hr_osoba_mira",
+      "vimeo_id": "531086595"
+    },
+    "19": {
+      "bytes": 22470584,
+      "file": "19.mp4",
+      "quality": "hd",
+      "title": "19_hr_vjernost",
+      "vimeo_id": "531086707"
+    },
+    "2": {
+      "bytes": 41217921,
+      "file": "2.mp4",
+      "quality": "hd",
+      "title": "02_hr_naucite_ih_poslusnosti",
+      "vimeo_id": "531085691"
+    },
+    "20": {
+      "aliased": true,
+      "bytes": 22470584,
+      "file": "20.mp4",
+      "quality": "hd",
+      "title": "19_hr_vjernost",
+      "vimeo_id": "531086707"
+    },
+    "21": {
+      "bytes": 66505170,
+      "file": "21.mp4",
+      "quality": "hd",
+      "title": "21_hr_3_3_grupe",
+      "vimeo_id": "531086810"
+    },
+    "22": {
+      "bytes": 46221413,
+      "file": "22.mp4",
+      "quality": "hd",
+      "title": "22_hr_krug_treninga",
+      "vimeo_id": "531086967"
+    },
+    "23": {
+      "bytes": 24017979,
+      "file": "23.mp4",
+      "quality": "hd",
+      "title": "23_hr_voditeljske_grupe",
+      "vimeo_id": "531087097"
+    },
+    "24": {
+      "bytes": 41003805,
+      "file": "24.mp4",
+      "quality": "hd",
+      "title": "24_hr_nesekvencijalno",
+      "vimeo_id": "531087186"
+    },
+    "25": {
+      "bytes": 38714289,
+      "file": "25.mp4",
+      "quality": "hd",
+      "title": "25_hr_tempo",
+      "vimeo_id": "531087319"
+    },
+    "26": {
+      "bytes": 42387774,
+      "file": "26.mp4",
+      "quality": "hd",
+      "title": "26_hr_dio_dviju_crkava",
+      "vimeo_id": "531087496"
+    },
+    "28": {
+      "bytes": 3732462,
+      "file": "28.mp4",
+      "quality": "hd",
+      "title": "28_hr_kontrolni_popis",
+      "vimeo_id": "531090065"
+    },
+    "29": {
+      "bytes": 47178345,
+      "file": "29.mp4",
+      "quality": "hd",
+      "title": "29_hr_vodstvo_u_mrezama",
+      "vimeo_id": "531087711"
+    },
+    "3": {
+      "bytes": 45961431,
+      "file": "3.mp4",
+      "quality": "hd",
+      "title": "03_hr_duhovno_disanje",
+      "vimeo_id": "531085818"
+    },
+    "30": {
+      "bytes": 13894182,
+      "file": "30.mp4",
+      "quality": "hd",
+      "title": "30_hr_grupe_ravnopravnog_mentorstva",
+      "vimeo_id": "531090233"
+    },
+    "4": {
+      "bytes": 8937333,
+      "file": "4.mp4",
+      "quality": "hd",
+      "title": "04_hr_soaps",
+      "vimeo_id": "531089243"
+    },
+    "5": {
+      "bytes": 3492540,
+      "file": "5.mp4",
+      "quality": "hd",
+      "title": "05_hr_grupe_odgovornosti",
+      "vimeo_id": "531089272"
+    },
+    "6": {
+      "bytes": 52588795,
+      "file": "6.mp4",
+      "quality": "hd",
+      "title": "06_hr_proizvodaci_protiv_potrosaca",
+      "vimeo_id": "531085942"
+    },
+    "69": {
+      "bytes": 19921488,
+      "file": "69.mp4",
+      "quality": "hd",
+      "title": "69_hr_pregledni_video",
+      "vimeo_id": "531087937"
+    },
+    "7": {
+      "bytes": 5438705,
+      "file": "7.mp4",
+      "quality": "hd",
+      "title": "07_hr_molitveni_krug",
+      "vimeo_id": "531089301"
+    },
+    "70": {
+      "bytes": 35918865,
+      "file": "70.mp4",
+      "quality": "hd",
+      "title": "70_hr_kako_zume_radi",
+      "vimeo_id": "531088112"
+    },
+    "8": {
+      "bytes": 2953839,
+      "file": "8.mp4",
+      "quality": "hd",
+      "title": "08_hr_lista_od_100",
+      "vimeo_id": "531089336"
+    },
+    "9": {
+      "bytes": 21892075,
+      "file": "9.mp4",
+      "quality": "hd",
+      "title": "09_hr_duhovna_ekonomija",
+      "vimeo_id": "531086071"
+    }
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "aliases": {
+    "20": {
+      "from": "19",
+      "reason": "t20_b / Faithfulness slot; folder has 19 only"
+    }
+  },
+  "downloaded_at": "2026-11-22T02:54:24.489797+00:00",
+  "folder_id": "269507",
+  "folder_url": "https://vimeo.com/user/75461893/folder/269507",
+  "language_code": "de",
+  "source": "vimeo",
+  "user_id": "75461893",
+  "video_count": 33,
+  "videos": {
+    "1": {
+      "bytes": 34176479,
+      "file": "1.mp4",
+      "quality": null,
+      "title": "01_de_willkommen",
+      "vimeo_id": "452431949"
+    },
+    "10": {
+      "bytes": 41995451,
+      "file": "10.mp4",
+      "quality": null,
+      "title": "10_de_evangelium",
+      "vimeo_id": "452432252"
+    },
+    "11": {
+      "bytes": 11938226,
+      "file": "11.mp4",
+      "quality": null,
+      "title": "11_ger_Zume-Baptism.mp4",
+      "vimeo_id": "1164351968"
+    },
+    "12": {
+      "bytes": 18054016,
+      "file": "12.mp4",
+      "quality": null,
+      "title": "12_ger_Zume-ThreeMinuteTestimony.mp4",
+      "vimeo_id": "1164351984"
+    },
+    "13": {
+      "bytes": 42906891,
+      "file": "13.mp4",
+      "quality": null,
+      "title": "13_de_der-größte_segen",
+      "vimeo_id": "452432291"
+    },
+    "14": {
+      "bytes": 25604892,
+      "file": "14.mp4",
+      "quality": null,
+      "title": "14_de_entenküken_und_jüngerschaf",
+      "vimeo_id": "452432350"
+    },
+    "15": {
+      "bytes": 56025816,
+      "file": "15.mp4",
+      "quality": null,
+      "title": "15_de_erkenntnis",
+      "vimeo_id": "452432400"
+    },
+    "16": {
+      "bytes": 20703260,
+      "file": "16.mp4",
+      "quality": null,
+      "title": "16_ger_Zume-LordsSupper.mp4",
+      "vimeo_id": "1164352006"
+    },
+    "17": {
+      "bytes": 66707684,
+      "file": "17.mp4",
+      "quality": null,
+      "title": "17_ger_Zume-PrayerWalking.mp4",
+      "vimeo_id": "1164352011"
+    },
+    "18": {
+      "bytes": 36531700,
+      "file": "18.mp4",
+      "quality": null,
+      "title": "18_de_person_des_friedens",
+      "vimeo_id": "452432477"
+    },
+    "19": {
+      "bytes": 21459005,
+      "file": "19.mp4",
+      "quality": null,
+      "title": "19_de_treue",
+      "vimeo_id": "452432610"
+    },
+    "2": {
+      "bytes": 40331828,
+      "file": "2.mp4",
+      "quality": null,
+      "title": "02_de_lehrt_sie_halten_alles",
+      "vimeo_id": "452432008"
+    },
+    "20": {
+      "aliased": true,
+      "bytes": 21459005,
+      "file": "20.mp4",
+      "quality": null,
+      "title": "19_de_treue",
+      "vimeo_id": "452432610"
+    },
+    "21": {
+      "bytes": 63581006,
+      "file": "21.mp4",
+      "quality": null,
+      "title": "21_de_3_3_prozess",
+      "vimeo_id": "452432690"
+    },
+    "22": {
+      "bytes": 42681407,
+      "file": "22.mp4",
+      "quality": null,
+      "title": "22_de_trainingszyklus",
+      "vimeo_id": "452432829"
+    },
+    "23": {
+      "bytes": 22815774,
+      "file": "23.mp4",
+      "quality": null,
+      "title": "23_de_leiterschaftszellen",
+      "vimeo_id": "452432943"
+    },
+    "24": {
+      "bytes": 38922385,
+      "file": "24.mp4",
+      "quality": null,
+      "title": "24_de_schön_der_reihe_nach",
+      "vimeo_id": "452433008"
+    },
+    "25": {
+      "bytes": 37597325,
+      "file": "25.mp4",
+      "quality": null,
+      "title": "25_de_geschwindigkeit",
+      "vimeo_id": "452433123"
+    },
+    "26": {
+      "bytes": 40756958,
+      "file": "26.mp4",
+      "quality": null,
+      "title": "26_de_gemeinde_als_gestliche_familie",
+      "vimeo_id": "452433296"
+    },
+    "28": {
+      "bytes": 9139403,
+      "file": "28.mp4",
+      "quality": null,
+      "title": "28_ger_Zume-CoachingChecklist.mp4",
+      "vimeo_id": "1164352026"
+    },
+    "29": {
+      "bytes": 44421173,
+      "file": "29.mp4",
+      "quality": null,
+      "title": "29_de_leiterschaftsnetzwerke",
+      "vimeo_id": "452433494"
+    },
+    "3": {
+      "bytes": 43261466,
+      "file": "3.mp4",
+      "quality": null,
+      "title": "03_de_geistliches_atmen",
+      "vimeo_id": "452432067"
+    },
+    "30": {
+      "bytes": 30218023,
+      "file": "30.mp4",
+      "quality": null,
+      "title": "30_ger_Zume-PeerMentoring.mp4",
+      "vimeo_id": "1164352039"
+    },
+    "33": {
+      "bytes": 22757618,
+      "file": "33.mp4",
+      "quality": null,
+      "title": "33_de_Zume - 3 Circles.mp4",
+      "vimeo_id": "1164351873"
+    },
+    "4": {
+      "bytes": 15521740,
+      "file": "4.mp4",
+      "quality": null,
+      "title": "04_ger_Zume-SOAPS.mp4",
+      "vimeo_id": "1164351901"
+    },
+    "5": {
+      "bytes": 9736953,
+      "file": "5.mp4",
+      "quality": null,
+      "title": "05_ger_Zume-AccountabilityGroups.mp4",
+      "vimeo_id": "1164351929"
+    },
+    "6": {
+      "bytes": 49868525,
+      "file": "6.mp4",
+      "quality": null,
+      "title": "06_de_produzenten_statt_konsumenten",
+      "vimeo_id": "452432163"
+    },
+    "68": {
+      "bytes": 60764789,
+      "file": "68.mp4",
+      "quality": null,
+      "title": "68_de_4-Relationship.mp4",
+      "vimeo_id": "1164351909"
+    },
+    "69": {
+      "bytes": 19663550,
+      "file": "69.mp4",
+      "quality": "hd",
+      "title": "69_de_überblick",
+      "vimeo_id": "452433561"
+    },
+    "7": {
+      "bytes": 15288017,
+      "file": "7.mp4",
+      "quality": null,
+      "title": "07_ger_Zume-PrayerCycle.mp4",
+      "vimeo_id": "1164351944"
+    },
+    "70": {
+      "bytes": 35217470,
+      "file": "70.mp4",
+      "quality": null,
+      "title": "70_de_wie_funktioniert_zume",
+      "vimeo_id": "452433711"
+    },
+    "8": {
+      "bytes": 10278037,
+      "file": "8.mp4",
+      "quality": null,
+      "title": "08_ger_Zume-Listof100.mp4",
+      "vimeo_id": "1164351956"
+    },
+    "9": {
+      "bytes": 20332668,
+      "file": "9.mp4",
+      "quality": null,
+      "title": "09_de_gottes_weltordnung",
+      "vimeo_id": "452432213"
+    }
+  }
+}

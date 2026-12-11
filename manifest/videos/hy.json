@@ -1,0 +1,235 @@
+{
+  "aliases": {
+    "20": {
+      "from": "19",
+      "reason": "t20_b / Faithfulness slot; folder has 19 only"
+    }
+  },
+  "downloaded_at": "2026-12-04T18:17:43.044117+00:00",
+  "folder_id": "24008602",
+  "folder_url": "https://vimeo.com/user/75461893/folder/24008602",
+  "language_code": "hy",
+  "source": "vimeo",
+  "user_id": "75461893",
+  "video_count": 31,
+  "videos": {
+    "1": {
+      "bytes": 33419883,
+      "file": "1.mp4",
+      "quality": null,
+      "title": "01_hy_welcome_to_zume.mp4",
+      "vimeo_id": "1052242442"
+    },
+    "10": {
+      "bytes": 42675050,
+      "file": "10.mp4",
+      "quality": null,
+      "title": "10_hy_the_gospel.mp4",
+      "vimeo_id": "1052292946"
+    },
+    "11": {
+      "bytes": 6630580,
+      "file": "11.mp4",
+      "quality": null,
+      "title": "11_hy_baptism.mp4",
+      "vimeo_id": "1052283660"
+    },
+    "12": {
+      "bytes": 8618700,
+      "file": "12.mp4",
+      "quality": null,
+      "title": "12_hy_3_minute_testimony.mp4",
+      "vimeo_id": "1052283687"
+    },
+    "13": {
+      "bytes": 44515734,
+      "file": "13.mp4",
+      "quality": null,
+      "title": "13_hy_greatest_blessing.mp4",
+      "vimeo_id": "1052242523"
+    },
+    "14": {
+      "bytes": 25853305,
+      "file": "14.mp4",
+      "quality": null,
+      "title": "14_hy_duckling_discipleship.mp4",
+      "vimeo_id": "1052242543"
+    },
+    "15": {
+      "bytes": 59542880,
+      "file": "15.mp4",
+      "quality": null,
+      "title": "15_hy_eyes_to_see.mp4",
+      "vimeo_id": "1052242558"
+    },
+    "16": {
+      "bytes": 5562802,
+      "file": "16.mp4",
+      "quality": null,
+      "title": "16_hy_lords_supper.mp4",
+      "vimeo_id": "1052283711"
+    },
+    "17": {
+      "bytes": 17390004,
+      "file": "17.mp4",
+      "quality": null,
+      "title": "17_hy_prayer_walking.mp4",
+      "vimeo_id": "1052283734"
+    },
+    "18": {
+      "bytes": 36421796,
+      "file": "18.mp4",
+      "quality": null,
+      "title": "18_hy_person_of_peace.mp4",
+      "vimeo_id": "1052242577"
+    },
+    "19": {
+      "bytes": 22272365,
+      "file": "19.mp4",
+      "quality": null,
+      "title": "19_hy_faithfulness.mp4",
+      "vimeo_id": "1052242590"
+    },
+    "2": {
+      "bytes": 39802201,
+      "file": "2.mp4",
+      "quality": null,
+      "title": "02_hy_teach_them_to_obey.mp4",
+      "vimeo_id": "1052242460"
+    },
+    "20": {
+      "aliased": true,
+      "bytes": 22272365,
+      "file": "20.mp4",
+      "quality": null,
+      "title": "19_hy_faithfulness.mp4",
+      "vimeo_id": "1052242590"
+    },
+    "21": {
+      "bytes": 64079132,
+      "file": "21.mp4",
+      "quality": null,
+      "title": "21_hy_3_3_group_live.mp4",
+      "vimeo_id": "1052242606"
+    },
+    "22": {
+      "bytes": 45275775,
+      "file": "22.mp4",
+      "quality": null,
+      "title": "22_hy_training_cycle.mp4",
+      "vimeo_id": "1052242628"
+    },
+    "23": {
+      "bytes": 24205415,
+      "file": "23.mp4",
+      "quality": null,
+      "title": "23_hy_leadership_cells.mp4",
+      "vimeo_id": "1052242640"
+    },
+    "24": {
+      "bytes": 40447009,
+      "file": "24.mp4",
+      "quality": null,
+      "title": "24_hy_non_sequential.mp4",
+      "vimeo_id": "1052242662"
+    },
+    "25": {
+      "bytes": 37634414,
+      "file": "25.mp4",
+      "quality": null,
+      "title": "25_hy_pace.mp4",
+      "vimeo_id": "1052242683"
+    },
+    "26": {
+      "bytes": 40880003,
+      "file": "26.mp4",
+      "quality": null,
+      "title": "26_hy_part_of_two_churches.mp4",
+      "vimeo_id": "1052242702"
+    },
+    "28": {
+      "bytes": 3965554,
+      "file": "28.mp4",
+      "quality": null,
+      "title": "28_hy_coaching_checklist.mp4",
+      "vimeo_id": "1052283757"
+    },
+    "29": {
+      "bytes": 45827127,
+      "file": "29.mp4",
+      "quality": null,
+      "title": "29_hy_leadership_in_networks.mp4",
+      "vimeo_id": "1052242742"
+    },
+    "3": {
+      "bytes": 42019815,
+      "file": "3.mp4",
+      "quality": null,
+      "title": "03_hy_spiritual_breathing.mp4",
+      "vimeo_id": "1052242479"
+    },
+    "30": {
+      "bytes": 15793721,
+      "file": "30.mp4",
+      "quality": null,
+      "title": "30_hy_peer_mentoring.mp4",
+      "vimeo_id": "1052283775"
+    },
+    "4": {
+      "bytes": 10864301,
+      "file": "4.mp4",
+      "quality": null,
+      "title": "04_hy_soaps.mp4",
+      "vimeo_id": "1052283537"
+    },
+    "5": {
+      "bytes": 3319990,
+      "file": "5.mp4",
+      "quality": null,
+      "title": "05_hy_accountability_groups.mp4",
+      "vimeo_id": "1052283569"
+    },
+    "6": {
+      "bytes": 50975059,
+      "file": "6.mp4",
+      "quality": null,
+      "title": "06_hy_producers_vs_consumers.mp4",
+      "vimeo_id": "1052242490"
+    },
+    "69": {
+      "bytes": 19725369,
+      "file": "69.mp4",
+      "quality": null,
+      "title": "69_hy_overview.mp4",
+      "vimeo_id": "1052242760"
+    },
+    "7": {
+      "bytes": 5935638,
+      "file": "7.mp4",
+      "quality": null,
+      "title": "07_hy_prayer_cycle.mp4",
+      "vimeo_id": "1052283601"
+    },
+    "70": {
+      "bytes": 34319939,
+      "file": "70.mp4",
+      "quality": null,
+      "title": "70_hy_how_zume_works.mp4",
+      "vimeo_id": "1052242772"
+    },
+    "8": {
+      "bytes": 3394683,
+      "file": "8.mp4",
+      "quality": null,
+      "title": "08_hy_list_of_100.mp4",
+      "vimeo_id": "1052283636"
+    },
+    "9": {
+      "bytes": 20891706,
+      "file": "9.mp4",
+      "quality": null,
+      "title": "09_hy_spiritual_economy.mp4",
+      "vimeo_id": "1052242510"
+    }
+  }
+}

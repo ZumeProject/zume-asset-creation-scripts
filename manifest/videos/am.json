@@ -1,0 +1,249 @@
+{
+  "aliases": {
+    "20": {
+      "from": "19",
+      "reason": "t20_b / Faithfulness slot; folder has 19 only"
+    }
+  },
+  "downloaded_at": "2026-11-24T13:20:49.040462+00:00",
+  "folder_id": "420513",
+  "folder_url": "https://vimeo.com/user/75461893/folder/420513",
+  "language_code": "am",
+  "source": "vimeo",
+  "user_id": "75461893",
+  "video_count": 33,
+  "videos": {
+    "1": {
+      "bytes": 32715101,
+      "file": "1.mp4",
+      "quality": "hd",
+      "title": "01_am_welcome_to_zume.mp4",
+      "vimeo_id": "1096358698"
+    },
+    "10": {
+      "bytes": 39364975,
+      "file": "10.mp4",
+      "quality": "hd",
+      "title": "10_am_the_gospel.mp4",
+      "vimeo_id": "1096358832"
+    },
+    "11": {
+      "bytes": 11909878,
+      "file": "11.mp4",
+      "quality": "hd",
+      "title": "11_am_baptism.mp4",
+      "vimeo_id": "1096358837"
+    },
+    "12": {
+      "bytes": 18008715,
+      "file": "12.mp4",
+      "quality": "hd",
+      "title": "12_am_3_minute_testimony.mp4",
+      "vimeo_id": "1096358849"
+    },
+    "13": {
+      "bytes": 39967414,
+      "file": "13.mp4",
+      "quality": "hd",
+      "title": "13_am_greatest_blessing.mp4",
+      "vimeo_id": "1096358863"
+    },
+    "14": {
+      "bytes": 24079006,
+      "file": "14.mp4",
+      "quality": "hd",
+      "title": "14_am_duckling_discipleship.mp4",
+      "vimeo_id": "1096358874"
+    },
+    "15": {
+      "bytes": 51617210,
+      "file": "15.mp4",
+      "quality": "hd",
+      "title": "15_am_eyes_to_see.mp4",
+      "vimeo_id": "1096358886"
+    },
+    "16": {
+      "bytes": 20360255,
+      "file": "16.mp4",
+      "quality": "hd",
+      "title": "16_am_lords_supper.mp4",
+      "vimeo_id": "1096358897"
+    },
+    "17": {
+      "bytes": 65872078,
+      "file": "17.mp4",
+      "quality": "hd",
+      "title": "17_am_prayer_walking.mp4",
+      "vimeo_id": "1096358907"
+    },
+    "18": {
+      "bytes": 33902033,
+      "file": "18.mp4",
+      "quality": "hd",
+      "title": "18_am_person_of_peace.mp4",
+      "vimeo_id": "1096358930"
+    },
+    "19": {
+      "bytes": 20379261,
+      "file": "19.mp4",
+      "quality": "hd",
+      "title": "19_am_faithfulness.mp4",
+      "vimeo_id": "1096358949"
+    },
+    "2": {
+      "bytes": 37906741,
+      "file": "2.mp4",
+      "quality": "hd",
+      "title": "02_am_teach_them_to_obey.mp4",
+      "vimeo_id": "1096358726"
+    },
+    "20": {
+      "aliased": true,
+      "bytes": 20379261,
+      "file": "20.mp4",
+      "quality": "hd",
+      "title": "19_am_faithfulness.mp4",
+      "vimeo_id": "1096358949"
+    },
+    "21": {
+      "bytes": 57539705,
+      "file": "21.mp4",
+      "quality": "hd",
+      "title": "21_am_3:3rdsGroup.mp4",
+      "vimeo_id": "1096358965"
+    },
+    "22": {
+      "bytes": 40707587,
+      "file": "22.mp4",
+      "quality": "hd",
+      "title": "22_am_training_cycle.mp4",
+      "vimeo_id": "1096358976"
+    },
+    "23": {
+      "bytes": 21320799,
+      "file": "23.mp4",
+      "quality": "hd",
+      "title": "23_am_leadership_cells.mp4",
+      "vimeo_id": "1096358995"
+    },
+    "24": {
+      "bytes": 36719022,
+      "file": "24.mp4",
+      "quality": "hd",
+      "title": "24_am_non_sequential.mp4",
+      "vimeo_id": "1096359009"
+    },
+    "25": {
+      "bytes": 35642312,
+      "file": "25.mp4",
+      "quality": "hd",
+      "title": "25_am_pace.mp4",
+      "vimeo_id": "1096359022"
+    },
+    "26": {
+      "bytes": 38693576,
+      "file": "26.mp4",
+      "quality": "hd",
+      "title": "26_am_part_of_two_churches.mp4",
+      "vimeo_id": "1096359043"
+    },
+    "28": {
+      "bytes": 9128131,
+      "file": "28.mp4",
+      "quality": "hd",
+      "title": "28_am_coaching_checklist.mp4",
+      "vimeo_id": "1096359061"
+    },
+    "29": {
+      "bytes": 43263193,
+      "file": "29.mp4",
+      "quality": "hd",
+      "title": "29_am_leadership_in_networks.mp4",
+      "vimeo_id": "1096359076"
+    },
+    "3": {
+      "bytes": 40641742,
+      "file": "3.mp4",
+      "quality": "hd",
+      "title": "03_am_spiritual_breathing.mp4",
+      "vimeo_id": "1096358757"
+    },
+    "30": {
+      "bytes": 29878615,
+      "file": "30.mp4",
+      "quality": "hd",
+      "title": "30_am_peer_mentoring.mp4",
+      "vimeo_id": "1096359082"
+    },
+    "33": {
+      "bytes": 22714673,
+      "file": "33.mp4",
+      "quality": "hd",
+      "title": "33_3 Circles_Amharic.mp4",
+      "vimeo_id": "1096358740"
+    },
+    "4": {
+      "bytes": 14826996,
+      "file": "4.mp4",
+      "quality": "hd",
+      "title": "04_am_soaps.mp4",
+      "vimeo_id": "1096358771"
+    },
+    "5": {
+      "bytes": 9941805,
+      "file": "5.mp4",
+      "quality": "hd",
+      "title": "05_am_accountability_groups.mp4",
+      "vimeo_id": "1096358787"
+    },
+    "6": {
+      "bytes": 47145159,
+      "file": "6.mp4",
+      "quality": "hd",
+      "title": "06_am_producers_vs_consumers.mp4",
+      "vimeo_id": "1096358799"
+    },
+    "68": {
+      "bytes": 61465307,
+      "file": "68.mp4",
+      "quality": "hd",
+      "title": "68_am_4-Relationship_Amharic.mp4",
+      "vimeo_id": "1096358779"
+    },
+    "69": {
+      "bytes": 18535940,
+      "file": "69.mp4",
+      "quality": "hd",
+      "title": "69_am_overview.mp4",
+      "vimeo_id": "1096359100"
+    },
+    "7": {
+      "bytes": 14440779,
+      "file": "7.mp4",
+      "quality": "hd",
+      "title": "07_am_prayer_cycle.mp4",
+      "vimeo_id": "1096358807"
+    },
+    "70": {
+      "bytes": 33612808,
+      "file": "70.mp4",
+      "quality": "hd",
+      "title": "70_am_how_zume_works.mp4",
+      "vimeo_id": "1096359112"
+    },
+    "8": {
+      "bytes": 10476428,
+      "file": "8.mp4",
+      "quality": "hd",
+      "title": "08_am_list_of_100.mp4",
+      "vimeo_id": "1096358817"
+    },
+    "9": {
+      "bytes": 20225185,
+      "file": "9.mp4",
+      "quality": "hd",
+      "title": "09_am_spiritual_economy.mp4",
+      "vimeo_id": "1096358823"
+    }
+  }
+}

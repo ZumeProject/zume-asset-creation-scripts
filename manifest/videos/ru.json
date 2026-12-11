@@ -1,0 +1,271 @@
+{
+  "aliases": {
+    "20": {
+      "from": "19",
+      "reason": "t20_b / Faithfulness slot; folder has 19 only"
+    }
+  },
+  "downloaded_at": "2026-12-10T20:47:27.868260+00:00",
+  "folder_id": "269524",
+  "folder_url": "https://vimeo.com/user/75461893/folder/269524",
+  "language_code": "ru",
+  "source": "vimeo",
+  "updated_at": "2026-12-11T15:43:28.783308+00:00",
+  "updated_note": "2026-12-11: 10 records corrected to the newer uploads in folder 269524 (the files on disk were already these; only the ids were wrong).",
+  "user_id": "75461893",
+  "video_count": 33,
+  "videos": {
+    "1": {
+      "bytes": 33927120,
+      "file": "1.mp4",
+      "quality": "hd",
+      "title": "01_ru_добро_пожаловать_в_зуме",
+      "vimeo_id": "413922955"
+    },
+    "10": {
+      "bytes": 42160952,
+      "file": "10.mp4",
+      "quality": "hd",
+      "title": "10_ru_евангелие",
+      "vimeo_id": "414237237"
+    },
+    "11": {
+      "bytes": 12137623,
+      "file": "11.mp4",
+      "quality": "hd",
+      "replaced_reason": "zume.training plays newer upload in same folder",
+      "replaced_vimeo_id": "414241658",
+      "title": "11_ru_Zume-Baptism.mp4",
+      "vimeo_id": "1164354916"
+    },
+    "12": {
+      "bytes": 18296903,
+      "file": "12.mp4",
+      "quality": "hd",
+      "replaced_reason": "zume.training plays newer upload in same folder",
+      "replaced_vimeo_id": "414241818",
+      "title": "12_ru_Zume-ThreeMinuteTestimony.mp4",
+      "vimeo_id": "1164354939"
+    },
+    "13": {
+      "bytes": 45081552,
+      "file": "13.mp4",
+      "quality": "hd",
+      "title": "13_ru_величайшее_благословение",
+      "vimeo_id": "414242829"
+    },
+    "14": {
+      "bytes": 26388001,
+      "file": "14.mp4",
+      "quality": "hd",
+      "title": "14_ru_ученичество_по_утиному",
+      "vimeo_id": "414243427"
+    },
+    "15": {
+      "bytes": 57175278,
+      "file": "15.mp4",
+      "quality": "hd",
+      "title": "15_ru_глаза_чтобы_видеть",
+      "vimeo_id": "414244389"
+    },
+    "16": {
+      "bytes": 21008903,
+      "file": "16.mp4",
+      "quality": "hd",
+      "replaced_reason": "zume.training plays newer upload in same folder",
+      "replaced_vimeo_id": "414250823",
+      "title": "16_ru_Zume-LordsSupper.mp4",
+      "vimeo_id": "1164354956"
+    },
+    "17": {
+      "bytes": 67310620,
+      "file": "17.mp4",
+      "quality": "hd",
+      "replaced_reason": "zume.training plays newer upload in same folder",
+      "replaced_vimeo_id": "414251165",
+      "title": "17_ru_Zume-PrayerWalking.mp4",
+      "vimeo_id": "1164354971"
+    },
+    "18": {
+      "bytes": 36992467,
+      "file": "18.mp4",
+      "quality": "hd",
+      "title": "18_ru_человек_мира",
+      "vimeo_id": "414254315"
+    },
+    "19": {
+      "bytes": 22250122,
+      "file": "19.mp4",
+      "quality": "hd",
+      "title": "19_ru_верность",
+      "vimeo_id": "414255067"
+    },
+    "2": {
+      "bytes": 40457361,
+      "file": "2.mp4",
+      "quality": "hd",
+      "title": "02_ru_научите_их_исполнять",
+      "vimeo_id": "414224281"
+    },
+    "20": {
+      "aliased": true,
+      "bytes": 22250122,
+      "file": "20.mp4",
+      "quality": "hd",
+      "title": "19_ru_верность",
+      "vimeo_id": "414255067"
+    },
+    "21": {
+      "bytes": 65280491,
+      "file": "21.mp4",
+      "quality": "hd",
+      "title": "21_ru_3_3_группы",
+      "vimeo_id": "415146119"
+    },
+    "22": {
+      "bytes": 43680758,
+      "file": "22.mp4",
+      "quality": "hd",
+      "title": "22_ru_тренировочный_цикл",
+      "vimeo_id": "414255737"
+    },
+    "23": {
+      "bytes": 22601261,
+      "file": "23.mp4",
+      "quality": "hd",
+      "title": "23_ru_ячейки_лидерства",
+      "vimeo_id": "414256489"
+    },
+    "24": {
+      "bytes": 40681909,
+      "file": "24.mp4",
+      "quality": "hd",
+      "title": "24_ru_непоследовательный",
+      "vimeo_id": "414257095"
+    },
+    "25": {
+      "bytes": 37309352,
+      "file": "25.mp4",
+      "quality": "hd",
+      "title": "25_ru_темп",
+      "vimeo_id": "414257744"
+    },
+    "26": {
+      "bytes": 41284509,
+      "file": "26.mp4",
+      "quality": "hd",
+      "title": "26_ru_в_двух_церквях",
+      "vimeo_id": "414267157"
+    },
+    "28": {
+      "bytes": 9270763,
+      "file": "28.mp4",
+      "quality": "hd",
+      "replaced_reason": "zume.training plays newer upload in same folder",
+      "replaced_vimeo_id": "414270542",
+      "title": "28_ru_Zume-CoachingChecklist.mp4",
+      "vimeo_id": "1164354992"
+    },
+    "29": {
+      "bytes": 45738517,
+      "file": "29.mp4",
+      "quality": "hd",
+      "title": "29_ru_лидерство_в_сети",
+      "vimeo_id": "414270700"
+    },
+    "3": {
+      "bytes": 45432393,
+      "file": "3.mp4",
+      "quality": "hd",
+      "title": "03_ru_духовное_дыхание",
+      "vimeo_id": "414225493"
+    },
+    "30": {
+      "bytes": 30302787,
+      "file": "30.mp4",
+      "quality": "hd",
+      "replaced_reason": "zume.training plays newer upload in same folder",
+      "replaced_vimeo_id": "414294024",
+      "title": "30_ru_Zume-PeerMentoring.mp4",
+      "vimeo_id": "1164355009"
+    },
+    "33": {
+      "bytes": 22645537,
+      "file": "33.mp4",
+      "quality": "hd",
+      "title": "33_ru_Zume - 3 Circles.mp4",
+      "vimeo_id": "1164355023"
+    },
+    "4": {
+      "bytes": 15342381,
+      "file": "4.mp4",
+      "quality": "hd",
+      "replaced_reason": "zume.training plays newer upload in same folder",
+      "replaced_vimeo_id": "414228000",
+      "title": "04_ru_Zume-SOAPS.mp4",
+      "vimeo_id": "1164354825"
+    },
+    "5": {
+      "bytes": 9889553,
+      "file": "5.mp4",
+      "quality": "hd",
+      "replaced_reason": "zume.training plays newer upload in same folder",
+      "replaced_vimeo_id": "414228423",
+      "title": "05_ru_Zume-AccountabilityGroups.mp4",
+      "vimeo_id": "1164354867"
+    },
+    "6": {
+      "bytes": 50809849,
+      "file": "6.mp4",
+      "quality": "hd",
+      "title": "06_ru_производители_а_не_потребители",
+      "vimeo_id": "414231651"
+    },
+    "68": {
+      "bytes": 61323370,
+      "file": "68.mp4",
+      "quality": "hd",
+      "title": "68_ru_4-Relationship.mp4",
+      "vimeo_id": "1164354851"
+    },
+    "69": {
+      "bytes": 19855413,
+      "file": "69.mp4",
+      "quality": "hd",
+      "title": "69_ru_предисловие",
+      "vimeo_id": "414294529"
+    },
+    "7": {
+      "bytes": 15521954,
+      "file": "7.mp4",
+      "quality": "hd",
+      "replaced_reason": "zume.training plays newer upload in same folder",
+      "replaced_vimeo_id": "414235137",
+      "title": "07_ru_Zume-PrayerCycle.mp4",
+      "vimeo_id": "1164354886"
+    },
+    "70": {
+      "bytes": 35928089,
+      "file": "70.mp4",
+      "quality": "hd",
+      "title": "70_ru_как_работает_курс_zume",
+      "vimeo_id": "414294756"
+    },
+    "8": {
+      "bytes": 10385264,
+      "file": "8.mp4",
+      "quality": "hd",
+      "replaced_reason": "zume.training plays newer upload in same folder",
+      "replaced_vimeo_id": "414235438",
+      "title": "08_ru_Zume-Listof100.mp4",
+      "vimeo_id": "1164354902"
+    },
+    "9": {
+      "bytes": 21762948,
+      "file": "9.mp4",
+      "quality": "hd",
+      "title": "09_ru_духовная_экономика",
+      "vimeo_id": "414236661"
+    }
+  }
+}

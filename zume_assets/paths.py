@@ -13,6 +13,10 @@ Working files (safe to delete after a verified upload):
     <repo>/build/reference/
     <repo>/build/legacy/{lang}/           old slide-builder packer
 
+Tracked video provenance (Vimeo id per training number; keep in git):
+
+    <repo>/manifest/videos/{lang}.json
+
 Language pack status (stays when one language's working directory is removed):
 
     <repo>/build/language-status.md       columns: code, language, built, uploaded
@@ -60,7 +64,24 @@ def videos_dir(lang: str, root: Path | None = None) -> Path:
 
 
 def source_json(lang: str, root: Path | None = None) -> Path:
+    """Working copy of video provenance next to the MP4s (gitignored)."""
     return videos_dir(lang, root) / "SOURCE.json"
+
+
+def committed_video_source(lang: str, root: Path | None = None) -> Path:
+    """Tracked video provenance: ``manifest/videos/{lang}.json``.
+
+    Same shape as SOURCE.json without machine paths. Survives deleting build/.
+    """
+    return repo_root(root) / "manifest" / "videos" / f"{lang.strip().lower()}.json"
+
+
+def video_source_path(lang: str, root: Path | None = None) -> Path:
+    """Provenance to read: the committed record first, else build SOURCE.json."""
+    committed = committed_video_source(lang, root)
+    if committed.is_file():
+        return committed
+    return source_json(lang, root)
 
 
 def typst_build_dir(lang: str, course_type: str, root: Path | None = None) -> Path:

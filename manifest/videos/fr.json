@@ -1,0 +1,249 @@
+{
+  "aliases": {
+    "20": {
+      "from": "19",
+      "reason": "t20_b / Faithfulness slot; folder has 19 only"
+    }
+  },
+  "downloaded_at": "2026-11-22T04:07:39.795287+00:00",
+  "folder_id": "709009",
+  "folder_url": "https://vimeo.com/user/75461893/folder/709009",
+  "language_code": "fr",
+  "source": "vimeo",
+  "user_id": "75461893",
+  "video_count": 33,
+  "videos": {
+    "1": {
+      "bytes": 35214383,
+      "file": "1.mp4",
+      "quality": "hd",
+      "title": "01_fr_bienvenue_chez_zume_NEW",
+      "vimeo_id": "609354599"
+    },
+    "10": {
+      "bytes": 48392263,
+      "file": "10.mp4",
+      "quality": "hd",
+      "title": "10_fr_la_bonne_nouvelle",
+      "vimeo_id": "364517169"
+    },
+    "11": {
+      "bytes": 11926275,
+      "file": "11.mp4",
+      "quality": "hd",
+      "title": "11_fr_baptism.mp4",
+      "vimeo_id": "1096355937"
+    },
+    "12": {
+      "bytes": 18207306,
+      "file": "12.mp4",
+      "quality": "hd",
+      "title": "12_fr_3_minute_testimony.mp4",
+      "vimeo_id": "1096355951"
+    },
+    "13": {
+      "bytes": 47333402,
+      "file": "13.mp4",
+      "quality": "hd",
+      "title": "13_fr_la_plus_grande_benediction",
+      "vimeo_id": "364517180"
+    },
+    "14": {
+      "bytes": 30912742,
+      "file": "14.mp4",
+      "quality": "hd",
+      "title": "14_fr_faire_comme_les_canetons_NEW",
+      "vimeo_id": "609369149"
+    },
+    "15": {
+      "bytes": 61571659,
+      "file": "15.mp4",
+      "quality": "hd",
+      "title": "15_fr_des_yeux_pour_voir",
+      "vimeo_id": "364518232"
+    },
+    "16": {
+      "bytes": 19322041,
+      "file": "16.mp4",
+      "quality": "hd",
+      "title": "16_fr_lords_supper.mp4",
+      "vimeo_id": "1096355969"
+    },
+    "17": {
+      "bytes": 67438858,
+      "file": "17.mp4",
+      "quality": "hd",
+      "title": "17_fr_prayer_walking.mp4",
+      "vimeo_id": "1096355982"
+    },
+    "18": {
+      "bytes": 35140561,
+      "file": "18.mp4",
+      "quality": "hd",
+      "title": "18_fr_personne_de_paix",
+      "vimeo_id": "344991846"
+    },
+    "19": {
+      "bytes": 21603171,
+      "file": "19.mp4",
+      "quality": "hd",
+      "title": "19_fr_fidelite",
+      "vimeo_id": "344991860"
+    },
+    "2": {
+      "bytes": 46959356,
+      "file": "2.mp4",
+      "quality": "hd",
+      "title": "02_fr_Les_disciples_et_leglise_NEW",
+      "vimeo_id": "609357791"
+    },
+    "20": {
+      "aliased": true,
+      "bytes": 21603171,
+      "file": "20.mp4",
+      "quality": "hd",
+      "title": "19_fr_fidelite",
+      "vimeo_id": "344991860"
+    },
+    "21": {
+      "bytes": 68520555,
+      "file": "21.mp4",
+      "quality": "hd",
+      "title": "21_fr_groupe_3_3_live",
+      "vimeo_id": "367971959"
+    },
+    "22": {
+      "bytes": 46436189,
+      "file": "22.mp4",
+      "quality": "hd",
+      "title": "22_fr_cycledeformation_NEW",
+      "vimeo_id": "609371359"
+    },
+    "23": {
+      "bytes": 25166415,
+      "file": "23.mp4",
+      "quality": "hd",
+      "title": "23_fr_cellules_leader_NEW",
+      "vimeo_id": "609376134"
+    },
+    "24": {
+      "bytes": 39688502,
+      "file": "24.mp4",
+      "quality": "hd",
+      "title": "24_fr_non_sequentielle",
+      "vimeo_id": "344991886"
+    },
+    "25": {
+      "bytes": 38249973,
+      "file": "25.mp4",
+      "quality": "hd",
+      "title": "25_fr_cadence",
+      "vimeo_id": "344991897"
+    },
+    "26": {
+      "bytes": 44965502,
+      "file": "26.mp4",
+      "quality": "hd",
+      "title": "26_fr_deux_groupes_NEW",
+      "vimeo_id": "609377811"
+    },
+    "28": {
+      "bytes": 9446478,
+      "file": "28.mp4",
+      "quality": "hd",
+      "title": "28_fr_coaching_checklist.mp4",
+      "vimeo_id": "1096355989"
+    },
+    "29": {
+      "bytes": 51016525,
+      "file": "29.mp4",
+      "quality": "hd",
+      "title": "29_fr_leadership_en_reseaux",
+      "vimeo_id": "365133697"
+    },
+    "3": {
+      "bytes": 49191712,
+      "file": "3.mp4",
+      "quality": "hd",
+      "title": "03_fr_ecouter_et_obeir_NEW",
+      "vimeo_id": "623296808"
+    },
+    "30": {
+      "bytes": 29882457,
+      "file": "30.mp4",
+      "quality": "hd",
+      "title": "30_fr_peer_mentoring.mp4",
+      "vimeo_id": "1096355998"
+    },
+    "33": {
+      "bytes": 22674473,
+      "file": "33.mp4",
+      "quality": "hd",
+      "title": "33_fr_3 Circles_French.mp4",
+      "vimeo_id": "1096355857"
+    },
+    "4": {
+      "bytes": 15301946,
+      "file": "4.mp4",
+      "quality": "hd",
+      "title": "04_fr_soaps.mp4",
+      "vimeo_id": "1096355869"
+    },
+    "5": {
+      "bytes": 9448794,
+      "file": "5.mp4",
+      "quality": "hd",
+      "title": "05_fr_accountability_groups.mp4",
+      "vimeo_id": "1096355886"
+    },
+    "6": {
+      "bytes": 63494805,
+      "file": "6.mp4",
+      "quality": "hd",
+      "title": "06_fr_des_chretiens_acteurs_NEW",
+      "vimeo_id": "609362164"
+    },
+    "68": {
+      "bytes": 75130496,
+      "file": "68.mp4",
+      "quality": "hd",
+      "title": "68_fr_Les quatre relations",
+      "vimeo_id": "496734689"
+    },
+    "69": {
+      "bytes": 22588055,
+      "file": "69.mp4",
+      "quality": "hd",
+      "title": "69_fr_zume_dans_les_grandes_lignes",
+      "vimeo_id": "329565603"
+    },
+    "7": {
+      "bytes": 15246660,
+      "file": "7.mp4",
+      "quality": "hd",
+      "title": "07_fr_prayer_cycle.mp4",
+      "vimeo_id": "1096355905"
+    },
+    "70": {
+      "bytes": 35540584,
+      "file": "70.mp4",
+      "quality": "hd",
+      "title": "70_fr_comment_fonctionne_zume",
+      "vimeo_id": "344991924"
+    },
+    "8": {
+      "bytes": 10568137,
+      "file": "8.mp4",
+      "quality": "hd",
+      "title": "08_fr_list_of_100.mp4",
+      "vimeo_id": "1096355924"
+    },
+    "9": {
+      "bytes": 24314743,
+      "file": "9.mp4",
+      "quality": "hd",
+      "title": "09_fr_ecosysteme_spirituel_NEW",
+      "vimeo_id": "609366119"
+    }
+  }
+}

@@ -15,7 +15,7 @@ from pathlib import Path
 from typing import Any, Literal
 
 from .api import load_repo_root
-from .paths import capture_pack_dir, videos_dir
+from .paths import capture_pack_dir, committed_video_source, videos_dir
 
 COURSE_TYPES = ("10", "20", "intensive")
 EN_VIMEO_USER_ID = "75461893"
@@ -167,8 +167,10 @@ def check_language_pack_prereqs(
     elif mapped is not None and require_videos:
         folder_id, display = mapped
         downloaded = videos_dir(lang, root)
-        source = downloaded / "SOURCE.json"
-        if not source.exists() or not any(downloaded.glob("*.mp4")):
+        has_source = (downloaded / "SOURCE.json").exists() or committed_video_source(
+            lang, root
+        ).is_file()
+        if not has_source or not any(downloaded.glob("*.mp4")):
             issues.append(
                 _local_videos_issue(lang, folder_id, display, blocking=True)
             )
@@ -219,8 +221,10 @@ def check_build_readiness(
 
     folder_id, display = mapped
     downloaded = videos_dir(lang, root)
-    source = downloaded / "SOURCE.json"
-    videos_ok = source.exists() and any(downloaded.glob("*.mp4"))
+    has_source = (downloaded / "SOURCE.json").exists() or committed_video_source(
+        lang, root
+    ).is_file()
+    videos_ok = has_source and any(downloaded.glob("*.mp4"))
     if not videos_ok:
         issues.append(
             _local_videos_issue(

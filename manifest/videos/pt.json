@@ -1,0 +1,264 @@
+{
+  "aliases": {
+    "20": {
+      "from": "19",
+      "reason": "t20_b / Faithfulness slot; folder has 19 only"
+    }
+  },
+  "downloaded_at": "2026-12-10T20:43:17.782330+00:00",
+  "folder_id": "269523",
+  "folder_url": "https://vimeo.com/user/75461893/folder/269523",
+  "language_code": "pt",
+  "source": "vimeo",
+  "updated_at": "2026-12-11T15:55:03.237119+00:00",
+  "updated_note": "2026-12-11: 10 records corrected to the upload actually on disk. 3 is the newer upload but zume.training plays 325276238; 4 is the older upload but zume.training plays 1164350923.",
+  "user_id": "75461893",
+  "video_count": 32,
+  "videos": {
+    "1": {
+      "bytes": 21087407,
+      "file": "1.mp4",
+      "quality": "hd",
+      "title": "01_pt_bem_vindo_ao_zume",
+      "vimeo_id": "325038105"
+    },
+    "10": {
+      "bytes": 26924874,
+      "file": "10.mp4",
+      "quality": "hd",
+      "title": "10_pt_o_evangelho",
+      "vimeo_id": "325031889"
+    },
+    "11": {
+      "bytes": 12091460,
+      "file": "11.mp4",
+      "quality": null,
+      "replaced_reason": "record named the other upload with this number; local file is this one (verified by size)",
+      "replaced_vimeo_id": "387869719",
+      "title": "11_por_Zume-Baptism.mp4",
+      "vimeo_id": "1164351017"
+    },
+    "12": {
+      "bytes": 18214562,
+      "file": "12.mp4",
+      "quality": null,
+      "replaced_reason": "record named the other upload with this number; local file is this one (verified by size)",
+      "replaced_vimeo_id": "387869725",
+      "title": "12_por_Zume-ThreeMinuteTestimony.mp4",
+      "vimeo_id": "1164351030"
+    },
+    "13": {
+      "bytes": 31751076,
+      "file": "13.mp4",
+      "quality": "hd",
+      "title": "13_pt_a_melhor_bencao",
+      "vimeo_id": "389978861"
+    },
+    "14": {
+      "bytes": 15958044,
+      "file": "14.mp4",
+      "quality": "hd",
+      "title": "14_pt_aprendendo_com_os_patos",
+      "vimeo_id": "326236524"
+    },
+    "15": {
+      "bytes": 34889740,
+      "file": "15.mp4",
+      "quality": "hd",
+      "title": "15_pt_olhos_para_ver",
+      "vimeo_id": "327991523"
+    },
+    "16": {
+      "bytes": 20437975,
+      "file": "16.mp4",
+      "quality": null,
+      "replaced_reason": "record named the other upload with this number; local file is this one (verified by size)",
+      "replaced_vimeo_id": "387869727",
+      "title": "16_por_Zume-LordsSupper.mp4",
+      "vimeo_id": "1164351046"
+    },
+    "17": {
+      "bytes": 67271007,
+      "file": "17.mp4",
+      "quality": null,
+      "replaced_reason": "record named the other upload with this number; local file is this one (verified by size)",
+      "replaced_vimeo_id": "387869734",
+      "title": "17_por_Zume-PrayerWalking.mp4",
+      "vimeo_id": "1164351063"
+    },
+    "18": {
+      "bytes": 23411624,
+      "file": "18.mp4",
+      "quality": "hd",
+      "title": "18_pt_pessoa_de_paz",
+      "vimeo_id": "327991519"
+    },
+    "19": {
+      "bytes": 15339432,
+      "file": "19.mp4",
+      "quality": "hd",
+      "title": "19_pt_fidelidade",
+      "vimeo_id": "387869312"
+    },
+    "2": {
+      "bytes": 25788179,
+      "file": "2.mp4",
+      "quality": "hd",
+      "title": "02_pt_teach_them_to_obey",
+      "vimeo_id": "325031882"
+    },
+    "20": {
+      "aliased": true,
+      "bytes": 15339432,
+      "file": "20.mp4",
+      "quality": "hd",
+      "title": "19_pt_fidelidade",
+      "vimeo_id": "387869312"
+    },
+    "21": {
+      "bytes": 39230337,
+      "file": "21.mp4",
+      "quality": "sd",
+      "title": "21_pt_grupo_3_3",
+      "vimeo_id": "389978865"
+    },
+    "22": {
+      "bytes": 25489494,
+      "file": "22.mp4",
+      "quality": "hd",
+      "title": "22_pt_ciclo_de_treinamento",
+      "vimeo_id": "346463181"
+    },
+    "23": {
+      "bytes": 14613131,
+      "file": "23.mp4",
+      "quality": "hd",
+      "title": "23_pt_celulas_de_lideranca",
+      "vimeo_id": "334357349"
+    },
+    "24": {
+      "bytes": 26735743,
+      "file": "24.mp4",
+      "quality": "hd",
+      "title": "24_pt_nao_sequencial",
+      "vimeo_id": "389978874"
+    },
+    "25": {
+      "bytes": 21988386,
+      "file": "25.mp4",
+      "quality": "hd",
+      "title": "25_pt_ritmo",
+      "vimeo_id": "334576906"
+    },
+    "26": {
+      "bytes": 27637482,
+      "file": "26.mp4",
+      "quality": "hd",
+      "title": "26_pt_parte_de_duas_igrejas",
+      "vimeo_id": "387869318"
+    },
+    "28": {
+      "bytes": 9256029,
+      "file": "28.mp4",
+      "quality": null,
+      "replaced_reason": "record named the other upload with this number; local file is this one (verified by size)",
+      "replaced_vimeo_id": "387869750",
+      "title": "28_por_Zume-CoachingChecklist.mp4",
+      "vimeo_id": "1164351086"
+    },
+    "29": {
+      "bytes": 27953548,
+      "file": "29.mp4",
+      "quality": "hd",
+      "title": "29_pt_leadership_networks",
+      "vimeo_id": "346463177"
+    },
+    "3": {
+      "bytes": 22758114,
+      "file": "3.mp4",
+      "quality": null,
+      "replaced_reason": "record named the other upload with this number; local file is this one (verified by size)",
+      "replaced_vimeo_id": "325276238",
+      "title": "Zume - 3 Circles.mp4",
+      "vimeo_id": "1164351119"
+    },
+    "30": {
+      "bytes": 29979862,
+      "file": "30.mp4",
+      "quality": null,
+      "replaced_reason": "record named the other upload with this number; local file is this one (verified by size)",
+      "replaced_vimeo_id": "387869755",
+      "title": "30_por_Zume-PeerMentoring.mp4",
+      "vimeo_id": "1164351105"
+    },
+    "4": {
+      "bytes": 9941217,
+      "file": "4.mp4",
+      "quality": "hd",
+      "title": "04_pt_estudo_biblico_soaps",
+      "vimeo_id": "388105120"
+    },
+    "5": {
+      "bytes": 9772084,
+      "file": "5.mp4",
+      "quality": null,
+      "replaced_reason": "record named the other upload with this number; local file is this one (verified by size)",
+      "replaced_vimeo_id": "387869700",
+      "title": "05_por_accountability_groups.mp4",
+      "vimeo_id": "1164350951"
+    },
+    "6": {
+      "bytes": 40454185,
+      "file": "6.mp4",
+      "quality": "hd",
+      "title": "06_pt_produtores_x_consumidores",
+      "vimeo_id": "334357334"
+    },
+    "68": {
+      "bytes": 60441973,
+      "file": "68.mp4",
+      "quality": "hd",
+      "title": "68_pt_4-Relationship.mp4",
+      "vimeo_id": "1164350940"
+    },
+    "69": {
+      "bytes": 12697613,
+      "file": "69.mp4",
+      "quality": "hd",
+      "title": "69_pt_visao_geral",
+      "vimeo_id": "338755744"
+    },
+    "7": {
+      "bytes": 15512786,
+      "file": "7.mp4",
+      "quality": null,
+      "replaced_reason": "record named the other upload with this number; local file is this one (verified by size)",
+      "replaced_vimeo_id": "387869708",
+      "title": "07_por_Zume-PrayerCycle.mp4",
+      "vimeo_id": "1164350981"
+    },
+    "70": {
+      "bytes": 21420352,
+      "file": "70.mp4",
+      "quality": "hd",
+      "title": "70_pt_como_funciona_o_zume",
+      "vimeo_id": "334357352"
+    },
+    "8": {
+      "bytes": 10387039,
+      "file": "8.mp4",
+      "quality": null,
+      "replaced_reason": "record named the other upload with this number; local file is this one (verified by size)",
+      "replaced_vimeo_id": "387869716",
+      "title": "08_por_Zume-Listof100.mp4",
+      "vimeo_id": "1164351001"
+    },
+    "9": {
+      "bytes": 13089633,
+      "file": "9.mp4",
+      "quality": "hd",
+      "title": "09_pt_economia_espiritual",
+      "vimeo_id": "345722585"
+    }
+  }
+}

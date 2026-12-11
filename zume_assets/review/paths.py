@@ -12,6 +12,7 @@ from ..paths import (
     qr_dir,
     report_dir,
     source_json,
+    video_source_path,
     videos_dir,
 )
 
@@ -25,6 +26,7 @@ __all__ = [
     "qr_dir",
     "report_dir",
     "source_json",
+    "video_source_path",
     "videos_dir",
 ]
 

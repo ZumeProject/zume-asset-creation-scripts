@@ -1,0 +1,249 @@
+{
+  "aliases": {
+    "20": {
+      "from": "19",
+      "reason": "t20_b / Faithfulness slot; folder has 19 only"
+    }
+  },
+  "downloaded_at": "2026-12-10T17:31:10.928003+00:00",
+  "folder_id": "269512",
+  "folder_url": "https://vimeo.com/user/75461893/folder/269512",
+  "language_code": "it",
+  "source": "vimeo",
+  "user_id": "75461893",
+  "video_count": 33,
+  "videos": {
+    "1": {
+      "bytes": 32109507,
+      "file": "1.mp4",
+      "quality": "hd",
+      "title": "01_it_benvenuti_in_zume",
+      "vimeo_id": "297723604"
+    },
+    "10": {
+      "bytes": 43692099,
+      "file": "10.mp4",
+      "quality": "hd",
+      "title": "10_it_il_vangelo",
+      "vimeo_id": "311717361"
+    },
+    "11": {
+      "bytes": 12038268,
+      "file": "11.mp4",
+      "quality": null,
+      "title": "11_it_Baptism.mp4",
+      "vimeo_id": "1164353646"
+    },
+    "12": {
+      "bytes": 18283109,
+      "file": "12.mp4",
+      "quality": null,
+      "title": "12_it_3-Minute Testimony.mp4",
+      "vimeo_id": "1164353660"
+    },
+    "13": {
+      "bytes": 40460506,
+      "file": "13.mp4",
+      "quality": "hd",
+      "title": "13_it_massima_benedizione",
+      "vimeo_id": "311717328"
+    },
+    "14": {
+      "bytes": 29036248,
+      "file": "14.mp4",
+      "quality": "hd",
+      "title": "14_it_discepolare_come_anatroccoli",
+      "vimeo_id": "349579394"
+    },
+    "15": {
+      "bytes": 58172505,
+      "file": "15.mp4",
+      "quality": "hd",
+      "title": "15_it_occhi_per_vedere",
+      "vimeo_id": "324969140"
+    },
+    "16": {
+      "bytes": 20535410,
+      "file": "16.mp4",
+      "quality": null,
+      "title": "16_it_Lord’s Supper.mp4",
+      "vimeo_id": "1164353674"
+    },
+    "17": {
+      "bytes": 67017796,
+      "file": "17.mp4",
+      "quality": null,
+      "title": "17_it_Prayer Walking.mp4",
+      "vimeo_id": "1164353688"
+    },
+    "18": {
+      "bytes": 41982822,
+      "file": "18.mp4",
+      "quality": "hd",
+      "title": "18_una_persona_di_pace",
+      "vimeo_id": "349579395"
+    },
+    "19": {
+      "bytes": 20527483,
+      "file": "19.mp4",
+      "quality": "hd",
+      "title": "19_it_fedelta",
+      "vimeo_id": "311717336"
+    },
+    "2": {
+      "bytes": 40985890,
+      "file": "2.mp4",
+      "quality": "hd",
+      "title": "02_it_insegnare_loro_ad_ubbidire",
+      "vimeo_id": "297723617"
+    },
+    "20": {
+      "aliased": true,
+      "bytes": 20527483,
+      "file": "20.mp4",
+      "quality": "hd",
+      "title": "19_it_fedelta",
+      "vimeo_id": "311717336"
+    },
+    "21": {
+      "bytes": 75455449,
+      "file": "21.mp4",
+      "quality": "hd",
+      "title": "21_gruppi_3-3",
+      "vimeo_id": "349579401"
+    },
+    "22": {
+      "bytes": 41544713,
+      "file": "22.mp4",
+      "quality": "hd",
+      "title": "22_it_il_ciclo_di_addestramento",
+      "vimeo_id": "337275238"
+    },
+    "23": {
+      "bytes": 23999442,
+      "file": "23.mp4",
+      "quality": "hd",
+      "title": "23_it_cellule_di_leadership",
+      "vimeo_id": "324969143"
+    },
+    "24": {
+      "bytes": 35693570,
+      "file": "24.mp4",
+      "quality": "hd",
+      "title": "24_it_crescita_non_sequenziale",
+      "vimeo_id": "324969158"
+    },
+    "25": {
+      "bytes": 35795869,
+      "file": "25.mp4",
+      "quality": "hd",
+      "title": "25_it_la_velocita",
+      "vimeo_id": "311717349"
+    },
+    "26": {
+      "bytes": 38837881,
+      "file": "26.mp4",
+      "quality": "hd",
+      "title": "26_it_parte_di_due_chiese",
+      "vimeo_id": "337275242"
+    },
+    "28": {
+      "bytes": 9194364,
+      "file": "28.mp4",
+      "quality": null,
+      "title": "28_it_Coaching Checklist.mp4",
+      "vimeo_id": "1164353699"
+    },
+    "29": {
+      "bytes": 41727865,
+      "file": "29.mp4",
+      "quality": "hd",
+      "title": "29_it_leadership_in_collegamento",
+      "vimeo_id": "337315666"
+    },
+    "3": {
+      "bytes": 41234296,
+      "file": "3.mp4",
+      "quality": "hd",
+      "title": "03_it_soffio_spirituale",
+      "vimeo_id": "297723628"
+    },
+    "30": {
+      "bytes": 30152843,
+      "file": "30.mp4",
+      "quality": null,
+      "title": "30_it_peer_mentoring.mp4",
+      "vimeo_id": "1164353712"
+    },
+    "33": {
+      "bytes": 22641077,
+      "file": "33.mp4",
+      "quality": "hd",
+      "title": "33-it-Zume - 3 Circles.mp4",
+      "vimeo_id": "1164353719"
+    },
+    "4": {
+      "bytes": 15500637,
+      "file": "4.mp4",
+      "quality": null,
+      "title": "04_it_SOAPS.mp4",
+      "vimeo_id": "1164353533"
+    },
+    "5": {
+      "bytes": 10066603,
+      "file": "5.mp4",
+      "quality": null,
+      "title": "05_it_Accountability Groups.mp4",
+      "vimeo_id": "1164353584"
+    },
+    "6": {
+      "bytes": 51906953,
+      "file": "6.mp4",
+      "quality": "hd",
+      "title": "06_produttori_vs_consumatori",
+      "vimeo_id": "311717375"
+    },
+    "68": {
+      "bytes": 60458043,
+      "file": "68.mp4",
+      "quality": "hd",
+      "title": "68_it_4-Relationship.mp4",
+      "vimeo_id": "1164353571"
+    },
+    "69": {
+      "bytes": 18889829,
+      "file": "69.mp4",
+      "quality": "hd",
+      "title": "69_it_come_e_nata_la_chiesa",
+      "vimeo_id": "306233528"
+    },
+    "7": {
+      "bytes": 15789800,
+      "file": "7.mp4",
+      "quality": null,
+      "title": "07_it_Prayer Cycle.mp4",
+      "vimeo_id": "1164353604"
+    },
+    "70": {
+      "bytes": 32931914,
+      "file": "70.mp4",
+      "quality": "hd",
+      "title": "70_it_come_zume_funziona",
+      "vimeo_id": "306233538"
+    },
+    "8": {
+      "bytes": 10408856,
+      "file": "8.mp4",
+      "quality": null,
+      "title": "08_it_List of 100.mp4",
+      "vimeo_id": "1164353624"
+    },
+    "9": {
+      "bytes": 21116750,
+      "file": "9.mp4",
+      "quality": "hd",
+      "title": "09_economia_spirituale",
+      "vimeo_id": "304686643"
+    }
+  }
+}
