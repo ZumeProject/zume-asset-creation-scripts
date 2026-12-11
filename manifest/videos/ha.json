@@ -1,0 +1,249 @@
+{
+  "aliases": {
+    "20": {
+      "from": "19",
+      "reason": "t20_b / Faithfulness slot; folder has 19 only"
+    }
+  },
+  "downloaded_at": "2026-12-02T16:29:09.980466+00:00",
+  "folder_id": "269509",
+  "folder_url": "https://vimeo.com/user/75461893/folder/269509",
+  "language_code": "ha",
+  "source": "vimeo",
+  "user_id": "75461893",
+  "video_count": 33,
+  "videos": {
+    "1": {
+      "bytes": 40027510,
+      "file": "1.mp4",
+      "quality": "hd",
+      "title": "01_ha_barka_da_zuwa_zume",
+      "vimeo_id": "374158034"
+    },
+    "10": {
+      "bytes": 49342136,
+      "file": "10.mp4",
+      "quality": "hd",
+      "title": "10_ha_Bishara",
+      "vimeo_id": "393277200"
+    },
+    "11": {
+      "bytes": 12008376,
+      "file": "11.mp4",
+      "quality": null,
+      "title": "11-ha-Zume-Baptism Volodymyr Shvets.mp4",
+      "vimeo_id": "1164352283"
+    },
+    "12": {
+      "bytes": 18123110,
+      "file": "12.mp4",
+      "quality": null,
+      "title": "12-ha-Zume-ThreeMinuteTestimony Volodymyr Shvets.mp4",
+      "vimeo_id": "1164352301"
+    },
+    "13": {
+      "bytes": 46837764,
+      "file": "13.mp4",
+      "quality": "hd",
+      "title": "13_ha_baban_albarka",
+      "vimeo_id": "374354973"
+    },
+    "14": {
+      "bytes": 29550440,
+      "file": "14.mp4",
+      "quality": "hd",
+      "title": "14_ha_Almajirici_dan_agwagwa",
+      "vimeo_id": "393277656"
+    },
+    "15": {
+      "bytes": 63879374,
+      "file": "15.mp4",
+      "quality": "hd",
+      "title": "15_ha_Idamu_don_gani",
+      "vimeo_id": "393277960"
+    },
+    "16": {
+      "bytes": 21004672,
+      "file": "16.mp4",
+      "quality": null,
+      "title": "16-ha-Zume-LordsSupper Volodymyr Shvets.mp4",
+      "vimeo_id": "1164352312"
+    },
+    "17": {
+      "bytes": 67569439,
+      "file": "17.mp4",
+      "quality": null,
+      "title": "17-ha-Zume-PrayerWalking Volodymyr Shvets.mp4",
+      "vimeo_id": "1164352330"
+    },
+    "18": {
+      "bytes": 42239509,
+      "file": "18.mp4",
+      "quality": "hd",
+      "title": "18_ha_Mutum_Mai_salama",
+      "vimeo_id": "393278615"
+    },
+    "19": {
+      "bytes": 43217093,
+      "file": "19.mp4",
+      "quality": "hd",
+      "title": "19_ha_Bangaskiya",
+      "vimeo_id": "393280295"
+    },
+    "2": {
+      "bytes": 48858250,
+      "file": "2.mp4",
+      "quality": "hd",
+      "title": "02_ha_koyar_da_su_yi_biyya",
+      "vimeo_id": "374159795"
+    },
+    "20": {
+      "aliased": true,
+      "bytes": 43217093,
+      "file": "20.mp4",
+      "quality": "hd",
+      "title": "19_ha_Bangaskiya",
+      "vimeo_id": "393280295"
+    },
+    "21": {
+      "bytes": 72487707,
+      "file": "21.mp4",
+      "quality": "hd",
+      "title": "21_ha_kungiyar_3_3.mp4",
+      "vimeo_id": "393276831"
+    },
+    "22": {
+      "bytes": 45880736,
+      "file": "22.mp4",
+      "quality": "hd",
+      "title": "22_ha_tsarin_koyarwa",
+      "vimeo_id": "374165725"
+    },
+    "23": {
+      "bytes": 27266781,
+      "file": "23.mp4",
+      "quality": "hd",
+      "title": "23_ha_kungiyoyi_jagoranci",
+      "vimeo_id": "374168260"
+    },
+    "24": {
+      "bytes": 43975901,
+      "file": "24.mp4",
+      "quality": "hd",
+      "title": "24_ha_Ba_jerin_abubuwa",
+      "vimeo_id": "393280646"
+    },
+    "25": {
+      "bytes": 43217456,
+      "file": "25.mp4",
+      "quality": "hd",
+      "title": "25_ha_Motsawa",
+      "vimeo_id": "393281099"
+    },
+    "26": {
+      "bytes": 46407625,
+      "file": "26.mp4",
+      "quality": "hd",
+      "title": "26_ha_bangare_biyu_na_ikkilisiyo",
+      "vimeo_id": "374169606"
+    },
+    "28": {
+      "bytes": 9224289,
+      "file": "28.mp4",
+      "quality": null,
+      "title": "28-ha-Zume-CoachingChecklist Volodymyr Shvets.mp4",
+      "vimeo_id": "1164352352"
+    },
+    "29": {
+      "bytes": 54361613,
+      "file": "29.mp4",
+      "quality": "hd",
+      "title": "29_ha_jagoranci_a_cikin_hanyoyin_sadarwa",
+      "vimeo_id": "374337547"
+    },
+    "3": {
+      "bytes": 53458731,
+      "file": "3.mp4",
+      "quality": "hd",
+      "title": "03_ha_numfashi_na_ruhanniya_",
+      "vimeo_id": "374162059"
+    },
+    "30": {
+      "bytes": 29955942,
+      "file": "30.mp4",
+      "quality": null,
+      "title": "30-ha-Zume-PeerMentoring Volodymyr Shvets.mp4",
+      "vimeo_id": "1164352372"
+    },
+    "33": {
+      "bytes": 22553133,
+      "file": "33.mp4",
+      "quality": "hd",
+      "title": "33-ha-3 Circles Volodymyr Shvets.mp4",
+      "vimeo_id": "1164352393"
+    },
+    "4": {
+      "bytes": 15047711,
+      "file": "4.mp4",
+      "quality": "hd",
+      "title": "04-ha-Zume-SOAPS Volodymyr Shvets.mp4",
+      "vimeo_id": "1164352196"
+    },
+    "5": {
+      "bytes": 10046362,
+      "file": "5.mp4",
+      "quality": null,
+      "title": "05-ha-Zume-AccountabilityGroups Volodymyr Shvets.mp4",
+      "vimeo_id": "1164352235"
+    },
+    "6": {
+      "bytes": 60298919,
+      "file": "6.mp4",
+      "quality": "hd",
+      "title": "06_ha_Masu_sarrafawa_gaba_da",
+      "vimeo_id": "393276642"
+    },
+    "68": {
+      "bytes": 60657023,
+      "file": "68.mp4",
+      "quality": "hd",
+      "title": "68-ha-4-Relationship Volodymyr Shvets.mp4",
+      "vimeo_id": "1164352209"
+    },
+    "69": {
+      "bytes": 23304871,
+      "file": "69.mp4",
+      "quality": "hd",
+      "title": "69_ha_duba_bayyanin_bidiyo",
+      "vimeo_id": "374340262"
+    },
+    "7": {
+      "bytes": 15427414,
+      "file": "7.mp4",
+      "quality": null,
+      "title": "07-ha-Zume-PrayerCycle Volodymyr Shvets.mp4",
+      "vimeo_id": "1164352252"
+    },
+    "70": {
+      "bytes": 39869092,
+      "file": "70.mp4",
+      "quality": "hd",
+      "title": "70_ha_Bidiyo_na_gabatarwa",
+      "vimeo_id": "393281438"
+    },
+    "8": {
+      "bytes": 10269919,
+      "file": "8.mp4",
+      "quality": null,
+      "title": "08-ha-Zume-Listof100 Volodymyr Shvets.mp4",
+      "vimeo_id": "1164352267"
+    },
+    "9": {
+      "bytes": 24298088,
+      "file": "9.mp4",
+      "quality": "hd",
+      "title": "09_ha_tattalin_arzaki_na_ruhaniya",
+      "vimeo_id": "374165006"
+    }
+  }
+}

@@ -18,6 +18,7 @@ After a language upload is verified, delete that language’s `build/{lang}/` an
 | Finished uploads (PDF, `.key`, PPTX) | `<repo>/output/{lang}/` — nine names only |
 | Typst intermediates | `<repo>/build/{lang}/{type}/` (`book.json`, `qr/`, `cache/`, diagram `images/`) |
 | Video downloads | `<repo>/build/{lang}/videos/` (+ `SOURCE.json`) |
+| Video provenance (tracked) | `<repo>/manifest/videos/{lang}.json` — commit it |
 | Review reports | `<repo>/build/{lang}/review/` |
 | Capture packs | `<repo>/build/{lang}/captures/{type}/` (`videos` → `../../videos`) |
 | Comparison downloads | `<repo>/build/reference/` |

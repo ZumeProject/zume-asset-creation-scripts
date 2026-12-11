@@ -9,7 +9,7 @@ from typing import Any
 
 from ..api import load_repo_root
 from .master import default_master_path, load_master, master_video_map
-from .paths import default_pack_dir, report_dir, source_json
+from .paths import default_pack_dir, report_dir, video_source_path
 from .report import exit_code_for, utc_now_iso, write_report
 
 _SLIDE_KEY_RE = re.compile(r"^t(\d+)_b$")
@@ -143,7 +143,7 @@ def check_videos(
     """Compare pack/SOURCE video ids + titles to the online master video map."""
     repo = root or load_repo_root()
     master_path = master_path or default_master_path(lang, course_type, repo)
-    source_path = source_path or source_json(lang, repo)
+    source_path = source_path or video_source_path(lang, repo)
     pack = (
         pack
         if pack is not None

@@ -1,0 +1,249 @@
+{
+  "aliases": {
+    "20": {
+      "from": "19",
+      "reason": "t20_b / Faithfulness slot; folder has 19 only"
+    }
+  },
+  "downloaded_at": "2026-12-01T00:40:45.479499+00:00",
+  "folder_id": "8436425",
+  "folder_url": "https://vimeo.com/user/75461893/folder/8436425",
+  "language_code": "ku",
+  "source": "vimeo",
+  "user_id": "75461893",
+  "video_count": 33,
+  "videos": {
+    "1": {
+      "bytes": 36157389,
+      "file": "1.mp4",
+      "quality": "hd",
+      "title": "01_ku_welcome_to_zume",
+      "vimeo_id": "677522996"
+    },
+    "10": {
+      "bytes": 46701247,
+      "file": "10.mp4",
+      "quality": "hd",
+      "title": "10_ku_the_gospel",
+      "vimeo_id": "677523233"
+    },
+    "11": {
+      "bytes": 10367203,
+      "file": "11.mp4",
+      "quality": "hd",
+      "title": "11_ku_baptism.mp4",
+      "vimeo_id": "1096356406"
+    },
+    "12": {
+      "bytes": 17558010,
+      "file": "12.mp4",
+      "quality": "hd",
+      "title": "12_ku_3_minute_testimony.mp4",
+      "vimeo_id": "1096356421"
+    },
+    "13": {
+      "bytes": 47483710,
+      "file": "13.mp4",
+      "quality": "hd",
+      "title": "13_ku_greatest_blessing",
+      "vimeo_id": "677523289"
+    },
+    "14": {
+      "bytes": 27937235,
+      "file": "14.mp4",
+      "quality": "hd",
+      "title": "14_ku_duckling_discipleship",
+      "vimeo_id": "677523361"
+    },
+    "15": {
+      "bytes": 63126950,
+      "file": "15.mp4",
+      "quality": "hd",
+      "title": "15_ku_eyes_to_see",
+      "vimeo_id": "677523457"
+    },
+    "16": {
+      "bytes": 19551790,
+      "file": "16.mp4",
+      "quality": "hd",
+      "title": "16_ku_lords_supper.mp4",
+      "vimeo_id": "1096356430"
+    },
+    "17": {
+      "bytes": 66059763,
+      "file": "17.mp4",
+      "quality": "hd",
+      "title": "17_ku_prayer_walking.mp4",
+      "vimeo_id": "1096356443"
+    },
+    "18": {
+      "bytes": 40340425,
+      "file": "18.mp4",
+      "quality": "hd",
+      "title": "18_ku_person_of_peace",
+      "vimeo_id": "677523568"
+    },
+    "19": {
+      "bytes": 20931913,
+      "file": "19.mp4",
+      "quality": "hd",
+      "title": "19_ku_faithfulness",
+      "vimeo_id": "677523679"
+    },
+    "2": {
+      "bytes": 42742430,
+      "file": "2.mp4",
+      "quality": "hd",
+      "title": "02_ku_teach_them_to_obey",
+      "vimeo_id": "677523035"
+    },
+    "20": {
+      "aliased": true,
+      "bytes": 20931913,
+      "file": "20.mp4",
+      "quality": "hd",
+      "title": "19_ku_faithfulness",
+      "vimeo_id": "677523679"
+    },
+    "21": {
+      "bytes": 70687925,
+      "file": "21.mp4",
+      "quality": "hd",
+      "title": "21_ku_33rdsGroup",
+      "vimeo_id": "677523755"
+    },
+    "22": {
+      "bytes": 43694065,
+      "file": "22.mp4",
+      "quality": "hd",
+      "title": "22_ku_training_cycle",
+      "vimeo_id": "677523841"
+    },
+    "23": {
+      "bytes": 26002829,
+      "file": "23.mp4",
+      "quality": "hd",
+      "title": "23_ku_leadership_cells",
+      "vimeo_id": "677523974"
+    },
+    "24": {
+      "bytes": 40358489,
+      "file": "24.mp4",
+      "quality": "hd",
+      "title": "24_ku_non_sequential",
+      "vimeo_id": "677524184"
+    },
+    "25": {
+      "bytes": 40765533,
+      "file": "25.mp4",
+      "quality": "hd",
+      "title": "25_ku_pace",
+      "vimeo_id": "677524352"
+    },
+    "26": {
+      "bytes": 41471942,
+      "file": "26.mp4",
+      "quality": "hd",
+      "title": "26_ku_part_of_two_churches",
+      "vimeo_id": "677524717"
+    },
+    "28": {
+      "bytes": 9004380,
+      "file": "28.mp4",
+      "quality": "hd",
+      "title": "28_ku_coaching_checklist.mp4",
+      "vimeo_id": "1096356450"
+    },
+    "29": {
+      "bytes": 50661434,
+      "file": "29.mp4",
+      "quality": "hd",
+      "title": "29_ku_leadership_in_networks",
+      "vimeo_id": "677524869"
+    },
+    "3": {
+      "bytes": 50323120,
+      "file": "3.mp4",
+      "quality": "hd",
+      "title": "03_ku_spiritual_breathing",
+      "vimeo_id": "677523075"
+    },
+    "30": {
+      "bytes": 29569471,
+      "file": "30.mp4",
+      "quality": "hd",
+      "title": "30_ku_peer_mentoring.mp4",
+      "vimeo_id": "1096356463"
+    },
+    "33": {
+      "bytes": 22300843,
+      "file": "33.mp4",
+      "quality": "hd",
+      "title": "33_ku_3 Circles_Kurdish Sorani.mp4",
+      "vimeo_id": "1096356338"
+    },
+    "4": {
+      "bytes": 14407362,
+      "file": "4.mp4",
+      "quality": "hd",
+      "title": "04_ku_soaps.mp4",
+      "vimeo_id": "1096356362"
+    },
+    "5": {
+      "bytes": 9351793,
+      "file": "5.mp4",
+      "quality": "hd",
+      "title": "05_ku_accountability_groups.mp4",
+      "vimeo_id": "1096356371"
+    },
+    "6": {
+      "bytes": 54401436,
+      "file": "6.mp4",
+      "quality": "hd",
+      "title": "06_ku_producers_vs_consumers",
+      "vimeo_id": "677523118"
+    },
+    "68": {
+      "bytes": 41313384,
+      "file": "68.mp4",
+      "quality": "hd",
+      "title": "68_ku_4 Relationships_Kurdish Sorani.mp4",
+      "vimeo_id": "1096356352"
+    },
+    "69": {
+      "bytes": 23436166,
+      "file": "69.mp4",
+      "quality": "hd",
+      "title": "69_ku_overview",
+      "vimeo_id": "677524964"
+    },
+    "7": {
+      "bytes": 13976335,
+      "file": "7.mp4",
+      "quality": "hd",
+      "title": "07_ku_prayer_cycle.mp4",
+      "vimeo_id": "1096356384"
+    },
+    "70": {
+      "bytes": 38192436,
+      "file": "70.mp4",
+      "quality": "hd",
+      "title": "70_ku_how_zume_works",
+      "vimeo_id": "677525300"
+    },
+    "8": {
+      "bytes": 10158038,
+      "file": "8.mp4",
+      "quality": "hd",
+      "title": "08_ku_list_of_100.mp4",
+      "vimeo_id": "1096356393"
+    },
+    "9": {
+      "bytes": 23460995,
+      "file": "9.mp4",
+      "quality": "hd",
+      "title": "09_ku_spiritual_economy",
+      "vimeo_id": "677523178"
+    }
+  }
+}

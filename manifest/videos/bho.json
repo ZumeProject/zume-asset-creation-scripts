@@ -1,0 +1,249 @@
+{
+  "aliases": {
+    "20": {
+      "from": "19",
+      "reason": "t20_b / Faithfulness slot; folder has 19 only"
+    }
+  },
+  "downloaded_at": "2026-11-25T19:44:51.252919+00:00",
+  "folder_id": "269502",
+  "folder_url": "https://vimeo.com/user/75461893/folder/269502",
+  "language_code": "bho",
+  "source": "vimeo",
+  "user_id": "75461893",
+  "video_count": 33,
+  "videos": {
+    "1": {
+      "bytes": 44156641,
+      "file": "1.mp4",
+      "quality": "hd",
+      "title": "01_bh_ ज़ूमे_में_स्वागत_बा",
+      "vimeo_id": "390639418"
+    },
+    "10": {
+      "bytes": 54522135,
+      "file": "10.mp4",
+      "quality": "hd",
+      "title": "10_bh_सुसमाचार",
+      "vimeo_id": "390639466"
+    },
+    "11": {
+      "bytes": 11829436,
+      "file": "11.mp4",
+      "quality": "hd",
+      "title": "11_bh_baptism.mp4",
+      "vimeo_id": "1096320335"
+    },
+    "12": {
+      "bytes": 18560032,
+      "file": "12.mp4",
+      "quality": "hd",
+      "title": "12_bh_3_minute_testimony.mp4",
+      "vimeo_id": "1096320348"
+    },
+    "13": {
+      "bytes": 54037224,
+      "file": "13.mp4",
+      "quality": "hd",
+      "title": "13_bh_खास_आर्शिवाद",
+      "vimeo_id": "390639472"
+    },
+    "14": {
+      "bytes": 34438897,
+      "file": "14.mp4",
+      "quality": "hd",
+      "title": "14_bh_बत्तख_के_बच्चन_वाली_चेलहाई",
+      "vimeo_id": "390639542"
+    },
+    "15": {
+      "bytes": 72042121,
+      "file": "15.mp4",
+      "quality": "hd",
+      "title": "15_bh_देखे_खातीर_ऑंख",
+      "vimeo_id": "390639483"
+    },
+    "16": {
+      "bytes": 20624875,
+      "file": "16.mp4",
+      "quality": "hd",
+      "title": "16_bh_lords_supper.mp4",
+      "vimeo_id": "1096320358"
+    },
+    "17": {
+      "bytes": 65584943,
+      "file": "17.mp4",
+      "quality": "hd",
+      "title": "17_bh_prayer_walking.mp4",
+      "vimeo_id": "1096320368"
+    },
+    "18": {
+      "bytes": 52057454,
+      "file": "18.mp4",
+      "quality": "hd",
+      "title": "18_bh_मेल_करावे_वाला_मनुष्य",
+      "vimeo_id": "390639487"
+    },
+    "19": {
+      "bytes": 27842417,
+      "file": "19.mp4",
+      "quality": "hd",
+      "title": "19_bh_इमानदारी",
+      "vimeo_id": "390639565"
+    },
+    "2": {
+      "bytes": 50189418,
+      "file": "2.mp4",
+      "quality": "hd",
+      "title": "02_bh_ओह_लोगन_के_आदेश_के_मानल_सिखाव",
+      "vimeo_id": "390639511"
+    },
+    "20": {
+      "aliased": true,
+      "bytes": 27842417,
+      "file": "20.mp4",
+      "quality": "hd",
+      "title": "19_bh_इमानदारी",
+      "vimeo_id": "390639565"
+    },
+    "21": {
+      "bytes": 81234309,
+      "file": "21.mp4",
+      "quality": "hd",
+      "title": "21_bh_तीन-तीन_गो_के_समूह",
+      "vimeo_id": "390641914"
+    },
+    "22": {
+      "bytes": 51433684,
+      "file": "22.mp4",
+      "quality": "hd",
+      "title": "22_bh_शिक्षा_दिहला_के_चकर",
+      "vimeo_id": "390641925"
+    },
+    "23": {
+      "bytes": 27412359,
+      "file": "23.mp4",
+      "quality": "hd",
+      "title": "23_bh_अगुवाई_के_ईकाई",
+      "vimeo_id": "390641929"
+    },
+    "24": {
+      "bytes": 45599773,
+      "file": "24.mp4",
+      "quality": "hd",
+      "title": "24_bh_बिना_गिनती",
+      "vimeo_id": "390641937"
+    },
+    "25": {
+      "bytes": 42482965,
+      "file": "25.mp4",
+      "quality": "hd",
+      "title": "25_bh_चाल",
+      "vimeo_id": "390641940"
+    },
+    "26": {
+      "bytes": 46150212,
+      "file": "26.mp4",
+      "quality": "hd",
+      "title": "26_bh_दुगो_कलीसिया_के_भाग",
+      "vimeo_id": "390641947"
+    },
+    "28": {
+      "bytes": 9038855,
+      "file": "28.mp4",
+      "quality": "hd",
+      "title": "28_bh_coaching_checklist.mp4",
+      "vimeo_id": "1096320377"
+    },
+    "29": {
+      "bytes": 52843634,
+      "file": "29.mp4",
+      "quality": "hd",
+      "title": "29_bh_परचार_में_(नेटवर्क)_अगुवाई",
+      "vimeo_id": "390641958"
+    },
+    "3": {
+      "bytes": 57466704,
+      "file": "3.mp4",
+      "quality": "hd",
+      "title": "03_bh_धार्मिक_सांस_लिहल",
+      "vimeo_id": "390639437"
+    },
+    "30": {
+      "bytes": 29576174,
+      "file": "30.mp4",
+      "quality": "hd",
+      "title": "30_bh_peer_mentoring.mp4",
+      "vimeo_id": "1096320385"
+    },
+    "33": {
+      "bytes": 22448100,
+      "file": "33.mp4",
+      "quality": "hd",
+      "title": "33_bho_3 Circles_Bhojpuri.mp4",
+      "vimeo_id": "1096320259"
+    },
+    "4": {
+      "bytes": 14176643,
+      "file": "4.mp4",
+      "quality": "hd",
+      "title": "04_bh_soaps.mp4",
+      "vimeo_id": "1096320275"
+    },
+    "5": {
+      "bytes": 9777470,
+      "file": "5.mp4",
+      "quality": "hd",
+      "title": "05_bh_accountability_groups.mp4",
+      "vimeo_id": "1096320294"
+    },
+    "6": {
+      "bytes": 64417397,
+      "file": "6.mp4",
+      "quality": "hd",
+      "title": "06_bh_बनावे_वाला_के_खिलाफ_कीने_वाला",
+      "vimeo_id": "390639518"
+    },
+    "68": {
+      "bytes": 61562117,
+      "file": "68.mp4",
+      "quality": "hd",
+      "title": "68_bho_4-Relationships_Bhojpuri.mp4",
+      "vimeo_id": "1096320288"
+    },
+    "69": {
+      "bytes": 24794440,
+      "file": "69.mp4",
+      "quality": "hd",
+      "title": "69_bh_जाचल_वीडियो",
+      "vimeo_id": "390641961"
+    },
+    "7": {
+      "bytes": 15180657,
+      "file": "7.mp4",
+      "quality": "hd",
+      "title": "07_bh_prayer_cycle.mp4",
+      "vimeo_id": "1096320308"
+    },
+    "70": {
+      "bytes": 42715761,
+      "file": "70.mp4",
+      "quality": "hd",
+      "title": "70_bh_ज़ूमे_शिक्षा_दिहल_केवना_तरीका_से_करी_ला?",
+      "vimeo_id": "390641966"
+    },
+    "8": {
+      "bytes": 10354213,
+      "file": "8.mp4",
+      "quality": "hd",
+      "title": "08_bh_list_of_100.mp4",
+      "vimeo_id": "1096320323"
+    },
+    "9": {
+      "bytes": 26226298,
+      "file": "9.mp4",
+      "quality": "hd",
+      "title": "09_bh_धार्मिक_धन_व्यवस्था",
+      "vimeo_id": "390639458"
+    }
+  }
+}

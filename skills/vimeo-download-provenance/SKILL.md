@@ -41,9 +41,21 @@ Accepted env aliases: `VIMEO_ACCESS_TOKEN` / `VIMEO_PERSONAL_ACCESS_TOKEN`, `VIM
 Writes:
 
 - `build/{lang}/videos/{n}.mp4` (training numbers from titles)
-- `build/{lang}/videos/SOURCE.json` with `source=vimeo`, `folder_id`, timestamps
+- `build/{lang}/videos/SOURCE.json` with `source=vimeo`, `folder_id`, timestamps (gitignored working copy)
+- `manifest/videos/{lang}.json` — **tracked** copy of the same record without absolute paths or per-run status (each video gets `file: "{n}.mp4"`)
 
-That tree is **gitignored** (`build/`).
+`build/` is **gitignored**. Commit `manifest/videos/{lang}.json` after a download or a hand correction so the Vimeo ids survive emptying `build/` and `output/`.
+
+Seed or refresh the tracked copy from an existing download (no network):
+
+```bash
+python3 slides/videos/sync_source_manifest.py --lang ru
+python3 slides/videos/sync_source_manifest.py --all
+```
+
+## Duplicate numbers in one folder
+
+Some folders hold an old and a new upload for the same training number (e.g. `ru` and `pt` have 2020 and 2025 uploads of 4, 5, 7, 8, 11, 12, 16, 17, 28, 30). The download keeps one per number: the `vimeo_id` in `manifest/videos/{lang}.json` if present, else the newest `created_time`, and logs `duplicate training N: using … skipped …`. The choice is recorded under `duplicates` in the provenance. Before this rule, both uploads raced on `{n}.mp4` and SOURCE could record the id of the file that was not kept, so trust the review (`review videos`), not the title.
 
 ## Secrets
 
@@ -54,6 +66,8 @@ That tree is **gitignored** (`build/`).
 ## Provenance rules
 
 - Prefer `provenance_matches_folder()` / `SOURCE.json` before trusting a video dir.
+- `review videos` and `prereqs` read `manifest/videos/{lang}.json` first, then `build/{lang}/videos/SOURCE.json`.
+- When correcting a wrong id, record `replaced_vimeo_id` + `replaced_reason` on the entry and update both copies (edit SOURCE.json, then `sync_source_manifest.py --lang`).
 - Do **not** silently fall back to `zume-file-mirror` / GCS for rebuilds.
 - Keynote embed reads the capture pack’s `videos/` symlink, which points at `build/{lang}/videos`.
 

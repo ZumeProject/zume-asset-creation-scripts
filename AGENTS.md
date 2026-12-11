@@ -66,7 +66,7 @@ python3 -m zume_assets prereqs --lang <lang>
 Checks:
 
 1. **Vimeo folder map** — `slide-builder/parts/vimeo-folders.json` must list `language_code` → `folder_id`
-2. **Local MP4s** — `build/{lang}/videos/` + `SOURCE.json` from the download script
+2. **Local MP4s** — `build/{lang}/videos/` + provenance (`manifest/videos/{lang}.json`, or `build/{lang}/videos/SOURCE.json`) from the download script
 3. **Presenter capture packs** — `build/{lang}/captures/{10|20|intensive}/` (`manifest.json` + PNGs). `videos/` in the pack is a symlink to `build/{lang}/videos`, not a second copy.
 
 Proven production folder ids (do not guess others):
@@ -90,7 +90,7 @@ python3 slides/videos/download_lang_vimeo.py --lang en
 python3 slides/videos/download_en_vimeo.py --out build/en/videos
 ```
 
-Writes numbered MP4s plus `SOURCE.json` provenance. Capture packs link `videos/` at that directory. Do **not** default to GCS / `zume-file-mirror`. Never log or commit Vimeo tokens from `.env`. Unmapped languages exit with explicit next steps (see `prereqs`).
+Writes numbered MP4s plus `SOURCE.json` provenance, and the tracked copy `manifest/videos/{lang}.json` (same record without machine paths). **Commit `manifest/videos/{lang}.json`** after every download or correction: it keeps the exact Vimeo id behind each training number when `build/` and `output/` are emptied, and review / prereqs read it first. When a Vimeo folder holds two uploads with the same number, the download keeps the id in the committed record; with no record yet, the newest upload (logged as `duplicate …`). Seed or refresh the tracked copy from an existing download with `python3 slides/videos/sync_source_manifest.py --lang <lang>` (or `--all`). Capture packs link `videos/` at that directory. Do **not** default to GCS / `zume-file-mirror`. Never log or commit Vimeo tokens from `.env`. Unmapped languages exit with explicit next steps (see `prereqs`).
 
 ### Keynote (macOS / Creator Studio)
 
@@ -138,7 +138,7 @@ Two repo-root folders, both gitignored:
 - `<repo>/build/legacy/{lang}/` — legacy slide-builder packer, if it is still run
 - `<repo>/build/language-status.md` — language pack status table (`code`, `language`, `built`, `uploaded`)
 
-**Gitignore policy:** `output/` and `build/` are ignored entirely. Do not commit PDFs, Keynote, PPTX, or videos. `images/` stays tracked source art for gap fillers. `manifest/review/` stays tracked (small master lists). `.env` stays gitignored. See the output-paths-worktrees skill.
+**Gitignore policy:** `output/` and `build/` are ignored entirely. Do not commit PDFs, Keynote, PPTX, or videos. `images/` stays tracked source art for gap fillers. `manifest/review/` stays tracked (small master lists). `manifest/videos/` stays tracked (video provenance; never put MP4s there). `.env` stays gitignored. See the output-paths-worktrees skill.
 
 `build/` is also the directory `python -m build` uses. Do not run that packaging command while a language pack is in `build/`.
 
@@ -167,6 +167,7 @@ build/reference/          comparison downloads
 output/{lang}/            gitignored PDF + Keynote + PPTX upload set
 manifest/                 course structure
 manifest/review/          on-demand review master lists ({lang}-{type}.json)
+manifest/videos/          committed video provenance ({lang}.json: Vimeo id per training number)
 pdf/templates/            Typst book template
 pdf/assets/               cover and logo
 images/                   tracked gap-filler art (do not move into build/)

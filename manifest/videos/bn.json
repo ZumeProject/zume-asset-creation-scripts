@@ -1,0 +1,249 @@
+{
+  "aliases": {
+    "20": {
+      "from": "19",
+      "reason": "t20_b / Faithfulness slot; folder has 19 only"
+    }
+  },
+  "downloaded_at": "2026-11-26T18:22:13.413740+00:00",
+  "folder_id": "269501",
+  "folder_url": "https://vimeo.com/user/75461893/folder/269501",
+  "language_code": "bn",
+  "source": "vimeo",
+  "user_id": "75461893",
+  "video_count": 33,
+  "videos": {
+    "1": {
+      "bytes": 40454692,
+      "file": "1.mp4",
+      "quality": "hd",
+      "title": "1_bn_জুমে_স্বাগতম",
+      "vimeo_id": "362811717"
+    },
+    "10": {
+      "bytes": 50696782,
+      "file": "10.mp4",
+      "quality": "hd",
+      "title": "10_bn_সুসমচার",
+      "vimeo_id": "362812000"
+    },
+    "11": {
+      "bytes": 11142762,
+      "file": "11.mp4",
+      "quality": "hd",
+      "title": "11_bn_বাপ্তিস্ম.mp4",
+      "vimeo_id": "982283168"
+    },
+    "12": {
+      "bytes": 17581898,
+      "file": "12.mp4",
+      "quality": "hd",
+      "title": "12_bn_৩_মিনিটের_সাক্ষ্য.mp4",
+      "vimeo_id": "982283184"
+    },
+    "13": {
+      "bytes": 48009147,
+      "file": "13.mp4",
+      "quality": "hd",
+      "title": "13_bn_মহান আশীর্বাদ",
+      "vimeo_id": "362812055"
+    },
+    "14": {
+      "bytes": 30087359,
+      "file": "14.mp4",
+      "quality": "hd",
+      "title": "14_bn_হংসশাবক_শাগরেদি",
+      "vimeo_id": "362812114"
+    },
+    "15": {
+      "bytes": 67439678,
+      "file": "15.mp4",
+      "quality": "hd",
+      "title": "15_bn_দেখার জন্য চোখ",
+      "vimeo_id": "362812157"
+    },
+    "16": {
+      "bytes": 20200061,
+      "file": "16.mp4",
+      "quality": "hd",
+      "title": "16_bn_প্রভু_ভোজ.mp4",
+      "vimeo_id": "982283193"
+    },
+    "17": {
+      "bytes": 65366633,
+      "file": "17.mp4",
+      "quality": "hd",
+      "title": "17_bn_প্রার্থনায়_এগিয়ে_যাওয়া.mp4",
+      "vimeo_id": "982283214"
+    },
+    "18": {
+      "bytes": 42126579,
+      "file": "18.mp4",
+      "quality": "hd",
+      "title": "18_bn_শান্তির_ব্যক্তি",
+      "vimeo_id": "362812208"
+    },
+    "19": {
+      "bytes": 25382918,
+      "file": "19.mp4",
+      "quality": "hd",
+      "title": "19_bn_বিশ্বস্ততা",
+      "vimeo_id": "362812278"
+    },
+    "2": {
+      "bytes": 49320054,
+      "file": "2.mp4",
+      "quality": "hd",
+      "title": "2_bn_তাদের_বাধ্য_হতে_শেখাও",
+      "vimeo_id": "362811766"
+    },
+    "20": {
+      "aliased": true,
+      "bytes": 25382918,
+      "file": "20.mp4",
+      "quality": "hd",
+      "title": "19_bn_বিশ্বস্ততা",
+      "vimeo_id": "362812278"
+    },
+    "21": {
+      "bytes": 71072231,
+      "file": "21.mp4",
+      "quality": "hd",
+      "title": "21_bn_3_3_এর গ্রুপ স্ক্রাইব",
+      "vimeo_id": "363347432"
+    },
+    "22": {
+      "bytes": 48296048,
+      "file": "22.mp4",
+      "quality": "hd",
+      "title": "22_bn_প্রশিক্ষণ_চক্র",
+      "vimeo_id": "362812321"
+    },
+    "23": {
+      "bytes": 26235434,
+      "file": "23.mp4",
+      "quality": "hd",
+      "title": "23_bn_লিডারশিপ_সেলস",
+      "vimeo_id": "362812382"
+    },
+    "24": {
+      "bytes": 45193514,
+      "file": "24.mp4",
+      "quality": "hd",
+      "title": "24_bn_অ-অনুক্রমিক",
+      "vimeo_id": "362812434"
+    },
+    "25": {
+      "bytes": 42379857,
+      "file": "25.mp4",
+      "quality": "hd",
+      "title": "25_bn_গতি",
+      "vimeo_id": "362812485"
+    },
+    "26": {
+      "bytes": 46630912,
+      "file": "26.mp4",
+      "quality": "hd",
+      "title": "26_bn_দুটি_গীর্জার_অংশ",
+      "vimeo_id": "362812543"
+    },
+    "28": {
+      "bytes": 8934525,
+      "file": "28.mp4",
+      "quality": "hd",
+      "title": "28_bn_কোচিং_চেকলিস্ট.mp4",
+      "vimeo_id": "982283224"
+    },
+    "29": {
+      "bytes": 52705827,
+      "file": "29.mp4",
+      "quality": "hd",
+      "title": "29_bn_নেটওয়ার্কে_নেতৃত্ব",
+      "vimeo_id": "362812741"
+    },
+    "3": {
+      "bytes": 53518018,
+      "file": "3.mp4",
+      "quality": "hd",
+      "title": "3_bn_আধ্যাত্মিক_শ্বাসক্রিয়া",
+      "vimeo_id": "362811828"
+    },
+    "30": {
+      "bytes": 29613593,
+      "file": "30.mp4",
+      "quality": "hd",
+      "title": "30_bn_সহকর্মী_পরামর্শদাতা_দল.mp4",
+      "vimeo_id": "982283249"
+    },
+    "33": {
+      "bytes": 26696343,
+      "file": "33.mp4",
+      "quality": "hd",
+      "title": "33-bn-3 Circles Galya Ustymchuk.mp4",
+      "vimeo_id": "1164352794"
+    },
+    "4": {
+      "bytes": 14445506,
+      "file": "4.mp4",
+      "quality": "hd",
+      "title": "4_bn_এস.ও.এ.পি.এস.রিপ্ট-2.mp4",
+      "vimeo_id": "982283078"
+    },
+    "5": {
+      "bytes": 9626622,
+      "file": "5.mp4",
+      "quality": "hd",
+      "title": "5_bn_জবাবদিহিতা_গোষ্ঠীগুলির.mp4",
+      "vimeo_id": "982283096"
+    },
+    "6": {
+      "bytes": 59127484,
+      "file": "6.mp4",
+      "quality": "hd",
+      "title": "6_bn_প্রযোজক_এবং_ভোক্তা",
+      "vimeo_id": "362811882"
+    },
+    "68": {
+      "bytes": 60809487,
+      "file": "68.mp4",
+      "quality": "hd",
+      "title": "68-bn-4-Relationship Volodymyr Shvets.mp4",
+      "vimeo_id": "1164352808"
+    },
+    "69": {
+      "bytes": 23398322,
+      "file": "69.mp4",
+      "quality": "hd",
+      "title": "69_bn_সংক্ষিপ্ত_বিবরণ_ভিডিও",
+      "vimeo_id": "362812840"
+    },
+    "7": {
+      "bytes": 15587079,
+      "file": "7.mp4",
+      "quality": "hd",
+      "title": "7_bn_প্রার্থনা_চক্র.mp4",
+      "vimeo_id": "982283116"
+    },
+    "70": {
+      "bytes": 39999168,
+      "file": "70.mp4",
+      "quality": "hd",
+      "title": "70_bn_ইন্ট্রো ভিডিও",
+      "vimeo_id": "362812961"
+    },
+    "8": {
+      "bytes": 10520289,
+      "file": "8.mp4",
+      "quality": "hd",
+      "title": "8_bn_১০০টি_রিপ্টের_তালিকা.mp4",
+      "vimeo_id": "982283146"
+    },
+    "9": {
+      "bytes": 24060056,
+      "file": "9.mp4",
+      "quality": "hd",
+      "title": "9_bn_আধ্যাত্মিক_অর্থনীতি",
+      "vimeo_id": "362811931"
+    }
+  }
+}

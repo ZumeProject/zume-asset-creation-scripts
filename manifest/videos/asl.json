@@ -1,0 +1,249 @@
+{
+  "aliases": {
+    "20": {
+      "from": "19",
+      "reason": "t20_b / Faithfulness slot; folder has 19 only"
+    }
+  },
+  "downloaded_at": "2026-11-24T02:57:44.678535+00:00",
+  "folder_id": "5198953",
+  "folder_url": "https://vimeo.com/user/75461893/folder/5198953",
+  "language_code": "asl",
+  "source": "vimeo",
+  "user_id": "75461893",
+  "video_count": 33,
+  "videos": {
+    "1": {
+      "bytes": 148759182,
+      "file": "1.mp4",
+      "quality": "hd",
+      "title": "01_asl_welome_to_zume",
+      "vimeo_id": "604597960"
+    },
+    "10": {
+      "bytes": 199548890,
+      "file": "10.mp4",
+      "quality": "hd",
+      "title": "10_asl_the_gospel",
+      "vimeo_id": "604630349"
+    },
+    "11": {
+      "bytes": 85424798,
+      "file": "11.mp4",
+      "quality": "hd",
+      "title": "11_asl_baptism",
+      "vimeo_id": "604642556"
+    },
+    "12": {
+      "bytes": 106404036,
+      "file": "12.mp4",
+      "quality": "hd",
+      "title": "12_asl_3_minute_testimony",
+      "vimeo_id": "604648169"
+    },
+    "13": {
+      "bytes": 532383145,
+      "file": "13.mp4",
+      "quality": "uhd",
+      "title": "13_asl_greatest_blessing_1",
+      "vimeo_id": "604651079"
+    },
+    "14": {
+      "bytes": 169084316,
+      "file": "14.mp4",
+      "quality": "hd",
+      "title": "14_asl_duckling_discipleship",
+      "vimeo_id": "604657898"
+    },
+    "15": {
+      "bytes": 268324340,
+      "file": "15.mp4",
+      "quality": "hd",
+      "title": "15_asl_eyes_to_see",
+      "vimeo_id": "604663856"
+    },
+    "16": {
+      "bytes": 66596662,
+      "file": "16.mp4",
+      "quality": "hd",
+      "title": "16_asl_lords_supper",
+      "vimeo_id": "604675333"
+    },
+    "17": {
+      "bytes": 208327864,
+      "file": "17.mp4",
+      "quality": "hd",
+      "title": "17_asl_prayer_walking",
+      "vimeo_id": "604677209"
+    },
+    "18": {
+      "bytes": 529090118,
+      "file": "18.mp4",
+      "quality": "uhd",
+      "title": "18_asl_person_of_peace",
+      "vimeo_id": "605269343"
+    },
+    "19": {
+      "bytes": 120029246,
+      "file": "19.mp4",
+      "quality": "hd",
+      "title": "19_asl_faithfulness",
+      "vimeo_id": "605278974"
+    },
+    "2": {
+      "bytes": 170199460,
+      "file": "2.mp4",
+      "quality": "hd",
+      "title": "02_asl_teach_them_to_obey",
+      "vimeo_id": "604601630"
+    },
+    "20": {
+      "aliased": true,
+      "bytes": 120029246,
+      "file": "20.mp4",
+      "quality": "hd",
+      "title": "19_asl_faithfulness",
+      "vimeo_id": "605278974"
+    },
+    "21": {
+      "bytes": 472422901,
+      "file": "21.mp4",
+      "quality": "hd",
+      "title": "21_asl_3_3_group_live",
+      "vimeo_id": "605333192"
+    },
+    "22": {
+      "bytes": 168665096,
+      "file": "22.mp4",
+      "quality": "hd",
+      "title": "22_asl_training_cycle",
+      "vimeo_id": "605286179"
+    },
+    "23": {
+      "bytes": 93140355,
+      "file": "23.mp4",
+      "quality": "hd",
+      "title": "23_asl_leadership_cells",
+      "vimeo_id": "605290230"
+    },
+    "24": {
+      "bytes": 210006575,
+      "file": "24.mp4",
+      "quality": "uhd",
+      "title": "24_asl_non_sequential",
+      "vimeo_id": "605292606"
+    },
+    "25": {
+      "bytes": 130158456,
+      "file": "25.mp4",
+      "quality": "hd",
+      "title": "25_asl_pace",
+      "vimeo_id": "605294641"
+    },
+    "26": {
+      "bytes": 175565570,
+      "file": "26.mp4",
+      "quality": "hd",
+      "title": "26_asl_part_of_two_churches",
+      "vimeo_id": "605298322"
+    },
+    "28": {
+      "bytes": 54885421,
+      "file": "28.mp4",
+      "quality": "hd",
+      "title": "28_asl_coaching_checklist",
+      "vimeo_id": "605305850"
+    },
+    "29": {
+      "bytes": 184910848,
+      "file": "29.mp4",
+      "quality": "hd",
+      "title": "29_asl_leadership_in_networks",
+      "vimeo_id": "605307589"
+    },
+    "3": {
+      "bytes": 321288614,
+      "file": "3.mp4",
+      "quality": "hd",
+      "title": "03_asl_spiritual_breathing",
+      "vimeo_id": "604605690"
+    },
+    "30": {
+      "bytes": 190791671,
+      "file": "30.mp4",
+      "quality": "hd",
+      "title": "30_asl_peer_mentoring",
+      "vimeo_id": "605320147"
+    },
+    "33": {
+      "bytes": 211210425,
+      "file": "33.mp4",
+      "quality": "hd",
+      "title": "33_asl_3 Circles Gospel Presentation.mp4",
+      "vimeo_id": "1164350555"
+    },
+    "4": {
+      "bytes": 117089251,
+      "file": "4.mp4",
+      "quality": "hd",
+      "title": "04_asl_soaps",
+      "vimeo_id": "604611523"
+    },
+    "5": {
+      "bytes": 45556051,
+      "file": "5.mp4",
+      "quality": "hd",
+      "title": "05_asl_accountability_groups",
+      "vimeo_id": "604614439"
+    },
+    "6": {
+      "bytes": 252523185,
+      "file": "6.mp4",
+      "quality": "hd",
+      "title": "06_asl_producers_vs_consumers",
+      "vimeo_id": "604616709"
+    },
+    "68": {
+      "bytes": 288192809,
+      "file": "68.mp4",
+      "quality": "hd",
+      "title": "68_asl_4 Relationships.mp4",
+      "vimeo_id": "1164350573"
+    },
+    "69": {
+      "bytes": 80004009,
+      "file": "69.mp4",
+      "quality": "hd",
+      "title": "69_asl_overview",
+      "vimeo_id": "605325016"
+    },
+    "7": {
+      "bytes": 81863638,
+      "file": "7.mp4",
+      "quality": "hd",
+      "title": "07_asl_prayer_cycle",
+      "vimeo_id": "604622472"
+    },
+    "70": {
+      "bytes": 144982924,
+      "file": "70.mp4",
+      "quality": "hd",
+      "title": "70_asl_how_zume_works",
+      "vimeo_id": "605327597"
+    },
+    "8": {
+      "bytes": 53444563,
+      "file": "8.mp4",
+      "quality": "hd",
+      "title": "08_asl_list_of_100",
+      "vimeo_id": "604624959"
+    },
+    "9": {
+      "bytes": 114673469,
+      "file": "9.mp4",
+      "quality": "hd",
+      "title": "09_asl_spiritual_economy",
+      "vimeo_id": "604626430"
+    }
+  }
+}

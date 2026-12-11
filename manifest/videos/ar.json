@@ -1,0 +1,259 @@
+{
+  "aliases": {
+    "20": {
+      "from": "19",
+      "reason": "t20_b / Faithfulness slot; folder has 19 only"
+    }
+  },
+  "downloaded_at": "2026-11-24T14:04:24.151117+00:00",
+  "folder_id": "171370",
+  "folder_url": "https://vimeo.com/user/75461893/folder/171370",
+  "language_code": "ar",
+  "source": "vimeo",
+  "user_id": "75461893",
+  "video_count": 33,
+  "videos": {
+    "1": {
+      "bytes": 31812793,
+      "file": "1.mp4",
+      "quality": "hd",
+      "title": "01-Ar-أهلاً بكم في زومي",
+      "vimeo_id": "299669566"
+    },
+    "10": {
+      "bytes": 40929771,
+      "file": "10.mp4",
+      "quality": "hd",
+      "title": "10-Ar-الإنجيل",
+      "vimeo_id": "300313980"
+    },
+    "11": {
+      "bytes": 11883730,
+      "file": "11.mp4",
+      "note": "SOURCE corrected: Arabic Vimeo folder has duplicate training numbers; kept remaster file matching online vimeoId (older folder dup ignored).",
+      "quality": null,
+      "title": "11-ar-Zume-Baptism.mp4",
+      "vimeo_id": "1164350148"
+    },
+    "12": {
+      "bytes": 17897029,
+      "file": "12.mp4",
+      "note": "SOURCE corrected: Arabic Vimeo folder has duplicate training numbers; kept remaster file matching online vimeoId (older folder dup ignored).",
+      "quality": null,
+      "title": "12-ar-Zume-ThreeMinuteTestimony.mp4",
+      "vimeo_id": "1164350171"
+    },
+    "13": {
+      "bytes": 37002736,
+      "file": "13.mp4",
+      "quality": "hd",
+      "title": "13-Ar-البركة العظمى",
+      "vimeo_id": "299696113"
+    },
+    "14": {
+      "bytes": 23309240,
+      "file": "14.mp4",
+      "quality": "hd",
+      "title": "14-Ar-تلمذة الفروخ",
+      "vimeo_id": "302069525"
+    },
+    "15": {
+      "bytes": 51339273,
+      "file": "15.mp4",
+      "quality": "hd",
+      "title": "15-Ar- رؤية الأماكن التي لا يوجد فيها ملكوت الله",
+      "vimeo_id": "300504641"
+    },
+    "16": {
+      "bytes": 20718842,
+      "file": "16.mp4",
+      "note": "SOURCE corrected: Arabic Vimeo folder has duplicate training numbers; kept remaster file matching online vimeoId (older folder dup ignored).",
+      "quality": null,
+      "title": "16-ar-Zume-LordsSupper.mp4",
+      "vimeo_id": "1164350195"
+    },
+    "17": {
+      "bytes": 66580817,
+      "file": "17.mp4",
+      "note": "SOURCE corrected: Arabic Vimeo folder has duplicate training numbers; kept remaster file matching online vimeoId (older folder dup ignored).",
+      "quality": null,
+      "title": "17-ar-Zume-PrayerWalking.mp4",
+      "vimeo_id": "1164350219"
+    },
+    "18": {
+      "bytes": 31923397,
+      "file": "18.mp4",
+      "quality": "hd",
+      "title": "18_Ar_إنسان السلام",
+      "vimeo_id": "303071898"
+    },
+    "19": {
+      "bytes": 18423805,
+      "file": "19.mp4",
+      "quality": "hd",
+      "title": "19-Ar- الأمانة",
+      "vimeo_id": "300742845"
+    },
+    "2": {
+      "bytes": 38197161,
+      "file": "2.mp4",
+      "quality": "hd",
+      "title": "02-Ar-التلاميذ والكنيسة",
+      "vimeo_id": "299675747"
+    },
+    "20": {
+      "aliased": true,
+      "bytes": 18423805,
+      "file": "20.mp4",
+      "quality": "hd",
+      "title": "19-Ar- الأمانة",
+      "vimeo_id": "300742845"
+    },
+    "21": {
+      "bytes": 65768881,
+      "file": "21.mp4",
+      "quality": "hd",
+      "title": "21_ar_مجموعة ٣-٣",
+      "vimeo_id": "350971389"
+    },
+    "22": {
+      "bytes": 39188819,
+      "file": "22.mp4",
+      "quality": "hd",
+      "title": "22-Ar- دورة التدريب",
+      "vimeo_id": "300771319"
+    },
+    "23": {
+      "bytes": 22108420,
+      "file": "23.mp4",
+      "quality": "hd",
+      "title": "23-Ar- خلايا القيادة",
+      "vimeo_id": "300981774"
+    },
+    "24": {
+      "bytes": 33511578,
+      "file": "24.mp4",
+      "quality": "hd",
+      "title": "24-Ar- نمو الغير متتابع",
+      "vimeo_id": "301558614"
+    },
+    "25": {
+      "bytes": 33433059,
+      "file": "25.mp4",
+      "quality": "hd",
+      "title": "25-Ar- السرعة",
+      "vimeo_id": "301569374"
+    },
+    "26": {
+      "bytes": 35972667,
+      "file": "26.mp4",
+      "quality": "hd",
+      "title": "26-Ar- جزء من كنيستين",
+      "vimeo_id": "301796378"
+    },
+    "28": {
+      "bytes": 8951678,
+      "file": "28.mp4",
+      "note": "SOURCE corrected: Arabic Vimeo folder has duplicate training numbers; kept remaster file matching online vimeoId (older folder dup ignored).",
+      "quality": null,
+      "title": "28-ar-Zume-CoachingChecklist.mp4",
+      "vimeo_id": "1164350241"
+    },
+    "29": {
+      "bytes": 41659359,
+      "file": "29.mp4",
+      "quality": "hd",
+      "title": "29-Ar- القيادة في شبكات العمل",
+      "vimeo_id": "301830385"
+    },
+    "3": {
+      "bytes": 40742893,
+      "file": "3.mp4",
+      "quality": "hd",
+      "title": "03-Ar-سماع الله وإطاعة ما نسمعه",
+      "vimeo_id": "299681096"
+    },
+    "30": {
+      "bytes": 29803564,
+      "file": "30.mp4",
+      "note": "SOURCE corrected: Arabic Vimeo folder has duplicate training numbers; kept remaster file matching online vimeoId (older folder dup ignored).",
+      "quality": null,
+      "title": "30-ar-Zume-PeerMentoring.mp4",
+      "vimeo_id": "1164350271"
+    },
+    "33": {
+      "bytes": 22537711,
+      "file": "33.mp4",
+      "quality": "hd",
+      "title": "33_ar_3 Circles_Arabic",
+      "vimeo_id": "1153454057"
+    },
+    "4": {
+      "bytes": 14944920,
+      "file": "4.mp4",
+      "note": "SOURCE corrected: Arabic Vimeo folder has duplicate training numbers; kept remaster file matching online vimeoId (older folder dup ignored).",
+      "quality": null,
+      "title": "04-ar-Zume-SOAPS.mp4",
+      "vimeo_id": "1164350075"
+    },
+    "5": {
+      "bytes": 9670461,
+      "file": "5.mp4",
+      "note": "SOURCE corrected: Arabic Vimeo folder has duplicate training numbers; kept remaster file matching online vimeoId (older folder dup ignored).",
+      "quality": null,
+      "title": "05-ar-Zume-AccountabilityGroups.mp4",
+      "vimeo_id": "1164350097"
+    },
+    "6": {
+      "bytes": 47673235,
+      "file": "6.mp4",
+      "quality": "hd",
+      "title": "06-Ar-منتجاً وليس مستهلكاً",
+      "vimeo_id": "299686158"
+    },
+    "68": {
+      "bytes": 86000247,
+      "file": "68.mp4",
+      "quality": "hd",
+      "title": "68_ar_4 Relationships_arabic",
+      "vimeo_id": "486629730"
+    },
+    "69": {
+      "bytes": 19471065,
+      "file": "69.mp4",
+      "quality": "hd",
+      "title": "69-Ar-نظرة عامة",
+      "vimeo_id": "299704362"
+    },
+    "7": {
+      "bytes": 14240120,
+      "file": "7.mp4",
+      "note": "SOURCE corrected: Arabic Vimeo folder has duplicate training numbers; kept remaster file matching online vimeoId (older folder dup ignored).",
+      "quality": null,
+      "title": "07-ar-Zume-PrayerCycle.mp4",
+      "vimeo_id": "1164350114"
+    },
+    "70": {
+      "bytes": 32088301,
+      "file": "70.mp4",
+      "quality": "hd",
+      "title": "70-Ar-كيف يعمل تدريب زومي",
+      "vimeo_id": "299709532"
+    },
+    "8": {
+      "bytes": 10145066,
+      "file": "8.mp4",
+      "note": "SOURCE corrected: Arabic Vimeo folder has duplicate training numbers; kept remaster file matching online vimeoId (older folder dup ignored).",
+      "quality": null,
+      "title": "08-ar-Zume-Listof100.mp4",
+      "vimeo_id": "1164350131"
+    },
+    "9": {
+      "bytes": 18776353,
+      "file": "9.mp4",
+      "quality": "hd",
+      "title": "09-Ar-الإقتصاد الروحي",
+      "vimeo_id": "300311475"
+    }
+  }
+}

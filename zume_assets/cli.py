@@ -111,7 +111,10 @@ def _cmd_review(argv: list[str] | None) -> int:
         "--source",
         type=Path,
         default=None,
-        help="SOURCE.json path (default: build/{lang}/videos/SOURCE.json)",
+        help=(
+            "Provenance path (default: manifest/videos/{lang}.json, "
+            "else build/{lang}/videos/SOURCE.json)"
+        ),
     )
     vid_p.add_argument(
         "--pack",

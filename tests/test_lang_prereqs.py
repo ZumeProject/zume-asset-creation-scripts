@@ -112,3 +112,28 @@ def test_build_readiness_full_blocks_videos_and_packs(tmp_path):
     blocked = {i.id for i in blocking_issues(issues)}
     assert "local_videos" in blocked
     assert "capture_pack_10" in blocked
+
+
+def test_committed_source_satisfies_provenance_but_not_mp4s(tmp_path):
+    folders = tmp_path / "slide-builder" / "parts"
+    folders.mkdir(parents=True)
+    (folders / "vimeo-folders.json").write_text(
+        '{"languages": [{"name": "test", "folder_id": "999", "language_code": "zz"}]}\n',
+        encoding="utf-8",
+    )
+    committed = tmp_path / "manifest" / "videos" / "zz.json"
+    committed.parent.mkdir(parents=True)
+    committed.write_text('{"folder_id": "999", "videos": {}}\n', encoding="utf-8")
+    store = tmp_path / "store"
+    store.mkdir()
+
+    # Committed record alone: MP4s still missing after build/ was emptied.
+    issues = check_build_readiness("zz", mode="full", course_type="10", root=tmp_path, store=store)
+    assert "local_videos" in {i.id for i in blocking_issues(issues)}
+
+    # Committed record + MP4s, no build SOURCE.json: videos are ready.
+    videos = tmp_path / "build" / "zz" / "videos"
+    videos.mkdir(parents=True)
+    (videos / "1.mp4").write_bytes(b"0")
+    issues = check_build_readiness("zz", mode="full", course_type="10", root=tmp_path, store=store)
+    assert "local_videos" not in {i.id for i in issues}

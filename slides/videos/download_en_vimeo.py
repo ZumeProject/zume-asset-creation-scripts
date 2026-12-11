@@ -33,7 +33,10 @@ from vimeo_folder import (  # noqa: E402
     EN_VIMEO_FOLDER_URL,
     EN_VIMEO_USER_ID,
     assert_en_folder_id,
+    load_committed_source,
     numeric_id_from_title,
+    pick_one_per_number,
+    write_committed_source,
     write_provenance,
 )
 
@@ -115,7 +118,7 @@ def list_folder_videos(client, folder_id: str) -> list[dict[str, Any]]:
                 params={
                     "page": page,
                     "per_page": 100,
-                    "fields": "uri,name,duration,link",
+                    "fields": "uri,name,duration,link,created_time",
                 },
             )
             if response.status_code >= 400:
@@ -249,6 +252,12 @@ def main(argv: list[str] | None = None) -> int:
 
     client = get_client()
     videos = list_folder_videos(client, folder_id)
+    pinned = load_committed_source("en")
+    if pinned and str(pinned.get("folder_id") or "") != str(folder_id):
+        pinned = None
+    videos, duplicate_notes = pick_one_per_number(videos, pinned=pinned)
+    for note in duplicate_notes:
+        print(f"duplicate {note}", flush=True)
     print(f"folder={EN_VIMEO_FOLDER_URL} videos={len(videos)}", flush=True)
     for video in videos:
         number = numeric_id_from_title(str(video.get("name") or ""))
@@ -288,6 +297,7 @@ def main(argv: list[str] | None = None) -> int:
 
     provenance = {
         "source": "vimeo",
+        "language_code": "en",
         "user_id": EN_VIMEO_USER_ID,
         "folder_id": folder_id,
         "folder_url": EN_VIMEO_FOLDER_URL,
@@ -295,8 +305,17 @@ def main(argv: list[str] | None = None) -> int:
         "video_count": len(by_training),
         "videos": by_training,
     }
+    if duplicate_notes:
+        provenance["duplicates"] = duplicate_notes
     path = write_provenance(args.out, provenance)
     print(f"wrote provenance {path} ({len(by_training)} numbered videos)", flush=True)
+    if args.out.resolve() == DEFAULT_OUT.resolve():
+        committed = write_committed_source("en", provenance)
+        print(
+            f"wrote committed provenance {committed.relative_to(REPO_ROOT)} "
+            "(commit this file)",
+            flush=True,
+        )
 
     failed = [r for r in results if r.get("status") not in {"downloaded", "cached", "skip"}]
     if failed:

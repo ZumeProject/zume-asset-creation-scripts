@@ -1,0 +1,249 @@
+{
+  "aliases": {
+    "20": {
+      "from": "19",
+      "reason": "t20_b / Faithfulness slot; folder has 19 only"
+    }
+  },
+  "downloaded_at": "2026-12-01T22:44:13.347746+00:00",
+  "folder_id": "269508",
+  "folder_url": "https://vimeo.com/user/75461893/folder/269508",
+  "language_code": "gu",
+  "source": "vimeo",
+  "user_id": "75461893",
+  "video_count": 33,
+  "videos": {
+    "1": {
+      "bytes": 34947184,
+      "file": "1.mp4",
+      "quality": "hd",
+      "title": "01_gj_ઝૂમેમાં_આપનું_સ્વાગત_છે",
+      "vimeo_id": "444193072"
+    },
+    "10": {
+      "bytes": 43386189,
+      "file": "10.mp4",
+      "quality": "hd",
+      "title": "10_gj_સુવાર્તા",
+      "vimeo_id": "444193123"
+    },
+    "11": {
+      "bytes": 12285375,
+      "file": "11.mp4",
+      "quality": "hd",
+      "title": "11_gj_બાપ્તિસ્મા.mp4",
+      "vimeo_id": "982283806"
+    },
+    "12": {
+      "bytes": 19594588,
+      "file": "12.mp4",
+      "quality": "hd",
+      "title": "12_gj_ત્રણ મિનિટ જુબાની.mp4",
+      "vimeo_id": "982283824"
+    },
+    "13": {
+      "bytes": 44643930,
+      "file": "13.mp4",
+      "quality": "hd",
+      "title": "13_gj_મહાન આશીર્વાદ",
+      "vimeo_id": "444193131"
+    },
+    "14": {
+      "bytes": 26722241,
+      "file": "14.mp4",
+      "quality": "hd",
+      "title": "14_gj_બતક_જેવી_શિષ્ય_વૃતિ",
+      "vimeo_id": "444193144"
+    },
+    "15": {
+      "bytes": 64103622,
+      "file": "15.mp4",
+      "quality": "hd",
+      "title": "15_gj_જોવામાટે_આંખો",
+      "vimeo_id": "444193147"
+    },
+    "16": {
+      "bytes": 22418066,
+      "file": "16.mp4",
+      "quality": "hd",
+      "title": "16_gj_પ્રભુ_નું_ભોજન.mp4",
+      "vimeo_id": "982283834"
+    },
+    "17": {
+      "bytes": 72770730,
+      "file": "17.mp4",
+      "quality": "hd",
+      "title": "17_gj_પ્રાર્થનામાં_ચાલવું.mp4",
+      "vimeo_id": "982283848"
+    },
+    "18": {
+      "bytes": 37449254,
+      "file": "18.mp4",
+      "quality": "hd",
+      "title": "18_gj_શાંતિનો_વ્યક્તિ",
+      "vimeo_id": "444193158"
+    },
+    "19": {
+      "bytes": 21954310,
+      "file": "19.mp4",
+      "quality": "hd",
+      "title": "19_gj_વિશ્વાસ",
+      "vimeo_id": "444193168"
+    },
+    "2": {
+      "bytes": 40851932,
+      "file": "2.mp4",
+      "quality": "hd",
+      "title": "02_gj_તેમને_આજ્ઞા_નું_પાલન_શીખવાડો",
+      "vimeo_id": "444193087"
+    },
+    "20": {
+      "aliased": true,
+      "bytes": 21954310,
+      "file": "20.mp4",
+      "quality": "hd",
+      "title": "19_gj_વિશ્વાસ",
+      "vimeo_id": "444193168"
+    },
+    "21": {
+      "bytes": 66289829,
+      "file": "21.mp4",
+      "quality": "hd",
+      "title": "21_gj_3:3_જી_જૂથ_નોંધ",
+      "vimeo_id": "444193502"
+    },
+    "22": {
+      "bytes": 44509099,
+      "file": "22.mp4",
+      "quality": "hd",
+      "title": "22_gj_તાલીમ_ચક્ર",
+      "vimeo_id": "444193177"
+    },
+    "23": {
+      "bytes": 22984216,
+      "file": "23.mp4",
+      "quality": "hd",
+      "title": "23_gj_નેતૃત્વ_કોટડી",
+      "vimeo_id": "444193188"
+    },
+    "24": {
+      "bytes": 40187758,
+      "file": "24.mp4",
+      "quality": "hd",
+      "title": "24_gj_બિન_ક્રમિક",
+      "vimeo_id": "444193194"
+    },
+    "25": {
+      "bytes": 38767961,
+      "file": "25.mp4",
+      "quality": "hd",
+      "title": "25_gj_ગતિ",
+      "vimeo_id": "444193204"
+    },
+    "26": {
+      "bytes": 41890819,
+      "file": "26.mp4",
+      "quality": "hd",
+      "title": "26_gj_બે_મંડળી_નો_ભાગ",
+      "vimeo_id": "444193222"
+    },
+    "28": {
+      "bytes": 10266622,
+      "file": "28.mp4",
+      "quality": "hd",
+      "title": "28_gj_કોચિંગ_ચેકલિસ્ટ.mp4",
+      "vimeo_id": "982283865"
+    },
+    "29": {
+      "bytes": 46960310,
+      "file": "29.mp4",
+      "quality": "hd",
+      "title": "29_gj_નેટવર્ક્સમાં_નેતૃત્વ",
+      "vimeo_id": "444193239"
+    },
+    "3": {
+      "bytes": 46433744,
+      "file": "3.mp4",
+      "quality": "hd",
+      "title": "03_gj_આધ્યાત્મિક_શ્વાસ",
+      "vimeo_id": "444193096"
+    },
+    "30": {
+      "bytes": 31862812,
+      "file": "30.mp4",
+      "quality": "hd",
+      "title": "30_gj_બારીક_માર્ગદર્શનઆપતાં_જૂથો.mp4",
+      "vimeo_id": "982283884"
+    },
+    "33": {
+      "bytes": 22458472,
+      "file": "33.mp4",
+      "quality": "hd",
+      "title": "33_gu_3_Circles.mp4",
+      "vimeo_id": "1131214354"
+    },
+    "4": {
+      "bytes": 16931437,
+      "file": "4.mp4",
+      "quality": "hd",
+      "title": "04_gj_એસ.ઓ.એ.પી.એસ. બાઇબલનો_અભ્યાસ.mp4",
+      "vimeo_id": "982283744"
+    },
+    "5": {
+      "bytes": 10621743,
+      "file": "5.mp4",
+      "quality": "hd",
+      "title": "05_gj_જવાબદાર_જૂથો.mp4",
+      "vimeo_id": "982283762"
+    },
+    "6": {
+      "bytes": 51964889,
+      "file": "6.mp4",
+      "quality": "hd",
+      "title": "06_gj_ઉત્પાદકો_વિ._ઉપભોક્તા",
+      "vimeo_id": "444193101"
+    },
+    "68": {
+      "bytes": 65091207,
+      "file": "68.mp4",
+      "quality": "hd",
+      "title": "68_gu_zume_4_Relationships_Gujarathi",
+      "vimeo_id": "749793398"
+    },
+    "69": {
+      "bytes": 20535281,
+      "file": "69.mp4",
+      "quality": "hd",
+      "title": "69_gj_વિહંગાવલોકન_વિડિઓ",
+      "vimeo_id": "444193248"
+    },
+    "7": {
+      "bytes": 17386537,
+      "file": "7.mp4",
+      "quality": "hd",
+      "title": "07_gj_પ્રાર્થના_ચક્ર.mp4",
+      "vimeo_id": "982283776"
+    },
+    "70": {
+      "bytes": 35969566,
+      "file": "70.mp4",
+      "quality": "hd",
+      "title": "70_gj_પ્રસ્તાવના_વિડિઓ",
+      "vimeo_id": "444193256"
+    },
+    "8": {
+      "bytes": 11280530,
+      "file": "8.mp4",
+      "quality": "hd",
+      "title": "08_gj_૧૦૦_ની_સૂચિ.mp4",
+      "vimeo_id": "982283792"
+    },
+    "9": {
+      "bytes": 21445282,
+      "file": "9.mp4",
+      "quality": "hd",
+      "title": "09_gj_આધ્યાત્મિક_અર્થતંત્ર",
+      "vimeo_id": "444193110"
+    }
+  }
+}
